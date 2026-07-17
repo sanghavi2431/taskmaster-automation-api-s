@@ -1,0 +1,2445 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>API Automation Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report dark">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">REST Assured Execution Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Jun 4, 2026 04:00:53 pm</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('exception-view')">
+<a id="nav-exception" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bug"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">clientTaskSetupTest</p>
+            <p class="text-sm">
+              <span>4:00:53 pm</span> / <span>00:00:04:692</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">clientTaskSetupTest</h5>
+<span class='badge badge-success'>06.04.2026 4:00:53 pm</span>
+<span class='badge badge-danger'>06.04.2026 4:00:58 pm</span>
+<span class='badge badge-default'>00:00:04:692</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:53 pm</td>
+        <td>
+          Starting Task Assignment flow
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:53 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/clients/getLoginUserRole<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>{Content-Type=application/json}</pre><br><b>REQUEST BODY:</b><pre>{"mobileno":2228800021}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:55 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 733 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "role": "client"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:56 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 472 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "request_id": "6b0c808f-d19a-43ef-b309-b0c00fb3bcfe"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:56 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 551 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "id": 112019,
+        "name": null,
+        "role_id": 13,
+        "email": null,
+        "mobile": "2228800021",
+        "shop_password": "d2ed0aaa30dded666188f615b1bc9714:d3b39706908ee117bbc0b74c84945f1f",
+        "isRegister": 1,
+        "pincode": null,
+        "city": null,
+        "address": null,
+        "woloo_id": null,
+        "host_facility": null,
+        "host_location": null,
+        "host_city": null,
+        "lat": null,
+        "lng": null,
+        "facility_type": "3",
+        "rolesAccess": "{\"/woloos\":false,\"/woloos-View\":false,\"/woloos-Edit\":false,\"/woloos-AddNew\":false,\"/woloos-Import\":false,\"/woloos-Delete\":false,\"/woloos-QRCode\":false,\"/woloos/bulk-upload/track/:jobId\":false,\"/woloos/bulk-upload/history\":false,\"/users\":false,\"/users-Edit\":false,\"/users-View\":false,\"/users-AddNew\":false,\"/users-BulkDelete\":false,\"/users-Delete\":false,\"/corporates\":false,\"/corporates-AddNew\":false,\"/corporates-Edit\":false,\"/corporates-View\":false,\"/corporates-BulkDelete\":false,\"/corporates-Delete\":false,\"/subscription\":false,\"/subscription-Edit\":false,\"/subscription-View\":false,\"/subscription-AddNew\":false,\"/subscription-BulkDelete\":false,\"/subscription-Delete\":false,\"/voucher\":false,\"/voucher-Edit\":false,\"/voucher-View\":false,\"/voucher-AddNew\":false,\"/voucher-Uses\":false,\"/voucher-BulkDelete\":false,\"/voucher-Delete\":false,\"/voucher-Export\":false,\"/voucher-Upload\":false,\"/voucher-Download\":false,\"/setting\":false,\"/admin\":false,\"/general\":false,\"/site\":false,\"/review\":false,\"/franchise\":false,\"/franchise-Edit\":false,\"/franchise-View\":false,\"/franchise-AddNew\":false,\"/franchise-Delete\":false,\"/transaction\":false,\"/reports\":false,\"/reports/preview\":false,\"/userReport\":false,\"/subscriptionReport\":false,\"/referrerReport\":false,\"/referrerHistoryReport\":false,\"/voucherReport\":false,\"/loyaltyReport\":false,\"/userReport-Export\":false,\"/subscriptionReport-Export\":false,\"/referrerReport-Export\":false,\"/referrerHistoryReport-Export\":false,\"/voucherReport-Export\":false,\"/loyaltyReport-Export\":false,\"/wolooRating\":false,\"/userOffer\":false,\"/userOffer-AddNew\":false,\"/userOffer-Edit\":false,\"/userOffer-View\":false,\"/userOffer-Delete\":false,\"/activeBlogs\":false,\"/activeBlogs-AddNew\":false,\"/activeBlogs-Edit\":false,\"/activeBlogs-Delete\":false,\"/blogCategory\":false,\"/blogCategory-AddNew\":false,\"/blogCategory-Edit\":false,\"/blogCategory-Delete\":false,\"/blogSubCategory\":false,\"/blogSubCategory-Edit\":false,\"/blogSubCategory-View\":false,\"/blogSubCategory-AddNew\":false,\"/blogSubCategory-Delete\":false,\"/client\":true,\"/client-Edit\":true,\"/client-AddNew\":false,\"/client-Delete\":false,\"/client-Onboard\":false,\"/location\":true,\"/location-Edit\":true,\"/location-AddNew\":true,\"/location-Delete\":true,\"/block\":true,\"/block-Edit\":true,\"/block-AddNew\":true,\"/block-Delete\":true,\"/facility\":true,\"/facility-Edit\":true,\"/facility-AddNew\":true,\"/facility-Delete\":true,\"/facility-Import\":true,\"/cluster\":true,\"/cluster-AddNew\":true,\"/cluster-Edit\":true,\"/cluster-Delete\":true,\"/booth\":true,\"/shift\":true,\"/shift-Edit\":true,\"/shift-AddNew\":true,\"/shift-Delete\":true,\"/task_checklist\":true,\"/task_checklist-AddNew\":true,\"/task_checklist-Edit\":true,\"/task_checklist-Delete\":true,\"/task_template\":true,\"/task_template-AddNew\":true,\"/task_template-Edit\":true,\"/task_template-Delete\":true,\"/templateMap\":true,\"/templateMap-AddNew\":true,\"/templateMap-Edit\":true,\"/templateMap-Delete\":true,\"/templateMap-Import\":true,\"/janitor\":true,\"/janitor-AddNew\":true,\"/janitor-Edit\":true,\"/janitor-Delete\":true,\"/supervisor\":true,\"/supervisor-AddNew\":true,\"/supervisor-Edit\":true,\"/supervisor-Delete\":true,\"/iotDevice\":true,\"/iotDevice-AddNew\":false,\"/iotDevice-Edit\":false,\"/iotDevice-Delete\":false,\"/dashboard_task\":false,\"/subscriptionPlans\":false,\"/plan\":false,\"/plan-AddNew\":false,\"/plan-Delete\":false,\"/addon\":false,\"/addon-AddNew\":false,\"/addon-Delete\":false,\"/iotData\":true,\"/accessDenied\":true,\"/subscriptionSetting\":false,\"/route\":true,\"/dashboard\":true,\"/facilityManager\":true,\"/facilityManager-AddNew\":true,\"/rbac\":false,\"/rbac-roleAdd\":false,\"/rbac-roleEdit\":false,\"/rbac-roleDelete\":false,\"/orders\":false,\"/hostOffer\":false,\"/hostOffer-Edit\":false,\"/hostOffer-AddNew\":false,\"/hostOffer-View\":false,\"/hostOffer-delete\":false,\"/upgrade\":false,\"/landing\":true,\"/offlinePayment\":false,\"/offlinePayment-AddNew\":false,\"/offlinePayment-Edit\":false,\"/offlinePayment-Delete\":false,\"/task-monitoring-list\":true,\"/alerts-list\":true,\"/review-list\":false}",
+        "permissions": "{\"showOnChangeModule\":false,\"defaultPageMapping\":\"/location-AddNew\",\"isLoodiscovery\":false,\"selectedModule\":1}",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEyMDE5LCJyb2xlX2lkIjoxMywiaWF0IjoxNzgwNTY5MDU2LCJuYmYiOjE3ODA1NjkwNTYsImV4cCI6MTc4ODM0NTA1NiwiaXNzIjoiaHR0cHM6Ly93b2xvby52ZXJpZmlub3cuY29tL2FwaS92MS9sb2dpbiIsInN1YiI6IjExMjAxOSIsImp0aSI6IkFCQ0RFRkdISUpLIn0.qd6Nr4H0jrvdeSB6KDCGTrgz-jYFptAQcI3ITQrDljc",
+        "user_id": 112019,
+        "medusa_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMUtUOTBZVDVNVlZRN1hQMjhKUjc4MVQyMiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFLVDkwWVQ0R0Q1NkQzMzhSV1RQMTk2QVIiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxS1Q5MFlUNU1WVlE3WFAyOEpSNzgxVDIyIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3ODA1NjkwNTcsImV4cCI6MTc4MDU3MjY1N30.F0ym6u6TyaKIk1mo53eCdxl-dB7bOzvswCzy3ga7Emk",
+        "region_id": "reg_01JPH693TAM20TXZEJNBJ5QBV4",
+        "cart_id": "cart_01KT90YTCPMGBG3F130HRY14QR",
+        "medusa_sync_status": "ok"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:57 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 201<br><br><b>RESPONSE TIME:</b> 211 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1014,
+        "client_type_id": 11,
+        "client_name": null,
+        "status": true,
+        "created_at": "2026-06-04T09:55:44.487Z",
+        "updated_at": "2026-06-04T09:55:46.878Z",
+        "client_user_id": 112019,
+        "plan_id": null,
+        "expiry_date": "2026-09-02T09:55:44.486Z",
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "email": null,
+        "mobile": "2228800021",
+        "org_name": null,
+        "woloo_points": 100,
+        "requires_task_image": true
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:57 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 205 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "client": {
+            "label": "2228800021",
+            "value": 1014
+        },
+        "checkpoints": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "isOnboardComplete": true,
+        "facility_ref": null
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:57 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 180 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "total": 1,
+        "facilities": [
+            {
+                "id": 1692,
+                "block_name": "BLD001",
+                "block_id": 1519,
+                "location_name": "Vellore",
+                "floor_number": 0,
+                "client_name": null,
+                "facility_name": "Hyna Home1",
+                "facility_type": "Home",
+                "description": "Facility containing 1 washroom",
+                "shift_ids": null,
+                "wah_score": "0.00",
+                "status": true,
+                "no_of_booths": 0,
+                "created_at": "2026-06-04T09:55:46.224Z",
+                "updated_at": "2026-06-04T09:55:46.224Z",
+                "cluster_id": 810,
+                "shifts": [
+                    {
+                        "end_time": "0:0:0",
+                        "shift_id": 985,
+                        "shift_name": "SFT001 (12:00:00 - 0:0:0)",
+                        "start_time": "12:00:00"
+                    }
+                ],
+                "subscription_status": "inactive",
+                "plan_id": null,
+                "plan_name": null,
+                "isFutureSubscription": false,
+                "isFreeTrial": true,
+                "total": "1"
+            }
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:57 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 201 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "data": [
+            {
+                "id": 1829,
+                "role_id": 1,
+                "name": "Dina",
+                "mobile": "2228800023",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 810,
+                "cluster_name": "CLUST001 (2228800021)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1903,
+                        "end_time": "2026-06-04T23:50:00",
+                        "start_time": "2026-06-04T23:00:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1904,
+                        "end_time": "2026-06-04T23:00:00",
+                        "start_time": "2026-06-04T22:10:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    }
+                ],
+                "total": 1,
+                "isClientIsSupervisor": false,
+                "isPresent": true
+            }
+        ],
+        "total": 1
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:58 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 201<br><br><b>RESPONSE TIME:</b> 296 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "client_id": 1014,
+        "facility_id": 1692,
+        "location_id": 1439,
+        "cluster_id": 810,
+        "janitor_ids": [
+            
+        ],
+        "janitor_ref_map": {
+            "j1": 1829
+        },
+        "shift_id": 985,
+        "task_template_ids": [
+            "1913"
+        ],
+        "auto_task_mapping_rows": 1
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:00:58 pm</td>
+        <td>
+          Client Task Assign flow completed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:00:58 pm</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">clientTaskSetupTest</p>
+            <p class="text-sm">
+              <span>4:00:58 pm</span> / <span>00:00:02:650</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">clientTaskSetupTest</h5>
+<span class='badge badge-success'>06.04.2026 4:00:58 pm</span>
+<span class='badge badge-danger'>06.04.2026 4:01:01 pm</span>
+<span class='badge badge-default'>00:00:02:650</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:58 pm</td>
+        <td>
+          Starting Task Assignment flow
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:58 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/clients/getLoginUserRole<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>{Content-Type=application/json}</pre><br><b>REQUEST BODY:</b><pre>{"mobileno":2228800021}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:58 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 204 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "role": "client"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:58 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 344 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "request_id": "e7c5c535-83b5-420e-906b-e640c2ba1d6d"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:59 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 398 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "id": 112019,
+        "name": null,
+        "role_id": 13,
+        "email": null,
+        "mobile": "2228800021",
+        "shop_password": "d2ed0aaa30dded666188f615b1bc9714:d3b39706908ee117bbc0b74c84945f1f",
+        "isRegister": 1,
+        "pincode": null,
+        "city": null,
+        "address": null,
+        "woloo_id": null,
+        "host_facility": null,
+        "host_location": null,
+        "host_city": null,
+        "lat": null,
+        "lng": null,
+        "facility_type": "3",
+        "rolesAccess": "{\"/woloos\":false,\"/woloos-View\":false,\"/woloos-Edit\":false,\"/woloos-AddNew\":false,\"/woloos-Import\":false,\"/woloos-Delete\":false,\"/woloos-QRCode\":false,\"/woloos/bulk-upload/track/:jobId\":false,\"/woloos/bulk-upload/history\":false,\"/users\":false,\"/users-Edit\":false,\"/users-View\":false,\"/users-AddNew\":false,\"/users-BulkDelete\":false,\"/users-Delete\":false,\"/corporates\":false,\"/corporates-AddNew\":false,\"/corporates-Edit\":false,\"/corporates-View\":false,\"/corporates-BulkDelete\":false,\"/corporates-Delete\":false,\"/subscription\":false,\"/subscription-Edit\":false,\"/subscription-View\":false,\"/subscription-AddNew\":false,\"/subscription-BulkDelete\":false,\"/subscription-Delete\":false,\"/voucher\":false,\"/voucher-Edit\":false,\"/voucher-View\":false,\"/voucher-AddNew\":false,\"/voucher-Uses\":false,\"/voucher-BulkDelete\":false,\"/voucher-Delete\":false,\"/voucher-Export\":false,\"/voucher-Upload\":false,\"/voucher-Download\":false,\"/setting\":false,\"/admin\":false,\"/general\":false,\"/site\":false,\"/review\":false,\"/franchise\":false,\"/franchise-Edit\":false,\"/franchise-View\":false,\"/franchise-AddNew\":false,\"/franchise-Delete\":false,\"/transaction\":false,\"/reports\":false,\"/reports/preview\":false,\"/userReport\":false,\"/subscriptionReport\":false,\"/referrerReport\":false,\"/referrerHistoryReport\":false,\"/voucherReport\":false,\"/loyaltyReport\":false,\"/userReport-Export\":false,\"/subscriptionReport-Export\":false,\"/referrerReport-Export\":false,\"/referrerHistoryReport-Export\":false,\"/voucherReport-Export\":false,\"/loyaltyReport-Export\":false,\"/wolooRating\":false,\"/userOffer\":false,\"/userOffer-AddNew\":false,\"/userOffer-Edit\":false,\"/userOffer-View\":false,\"/userOffer-Delete\":false,\"/activeBlogs\":false,\"/activeBlogs-AddNew\":false,\"/activeBlogs-Edit\":false,\"/activeBlogs-Delete\":false,\"/blogCategory\":false,\"/blogCategory-AddNew\":false,\"/blogCategory-Edit\":false,\"/blogCategory-Delete\":false,\"/blogSubCategory\":false,\"/blogSubCategory-Edit\":false,\"/blogSubCategory-View\":false,\"/blogSubCategory-AddNew\":false,\"/blogSubCategory-Delete\":false,\"/client\":true,\"/client-Edit\":true,\"/client-AddNew\":false,\"/client-Delete\":false,\"/client-Onboard\":false,\"/location\":true,\"/location-Edit\":true,\"/location-AddNew\":true,\"/location-Delete\":true,\"/block\":true,\"/block-Edit\":true,\"/block-AddNew\":true,\"/block-Delete\":true,\"/facility\":true,\"/facility-Edit\":true,\"/facility-AddNew\":true,\"/facility-Delete\":true,\"/facility-Import\":true,\"/cluster\":true,\"/cluster-AddNew\":true,\"/cluster-Edit\":true,\"/cluster-Delete\":true,\"/booth\":true,\"/shift\":true,\"/shift-Edit\":true,\"/shift-AddNew\":true,\"/shift-Delete\":true,\"/task_checklist\":true,\"/task_checklist-AddNew\":true,\"/task_checklist-Edit\":true,\"/task_checklist-Delete\":true,\"/task_template\":true,\"/task_template-AddNew\":true,\"/task_template-Edit\":true,\"/task_template-Delete\":true,\"/templateMap\":true,\"/templateMap-AddNew\":true,\"/templateMap-Edit\":true,\"/templateMap-Delete\":true,\"/templateMap-Import\":true,\"/janitor\":true,\"/janitor-AddNew\":true,\"/janitor-Edit\":true,\"/janitor-Delete\":true,\"/supervisor\":true,\"/supervisor-AddNew\":true,\"/supervisor-Edit\":true,\"/supervisor-Delete\":true,\"/iotDevice\":true,\"/iotDevice-AddNew\":false,\"/iotDevice-Edit\":false,\"/iotDevice-Delete\":false,\"/dashboard_task\":false,\"/subscriptionPlans\":false,\"/plan\":false,\"/plan-AddNew\":false,\"/plan-Delete\":false,\"/addon\":false,\"/addon-AddNew\":false,\"/addon-Delete\":false,\"/iotData\":true,\"/accessDenied\":true,\"/subscriptionSetting\":false,\"/route\":true,\"/dashboard\":true,\"/facilityManager\":true,\"/facilityManager-AddNew\":true,\"/rbac\":false,\"/rbac-roleAdd\":false,\"/rbac-roleEdit\":false,\"/rbac-roleDelete\":false,\"/orders\":false,\"/hostOffer\":false,\"/hostOffer-Edit\":false,\"/hostOffer-AddNew\":false,\"/hostOffer-View\":false,\"/hostOffer-delete\":false,\"/upgrade\":false,\"/landing\":true,\"/offlinePayment\":false,\"/offlinePayment-AddNew\":false,\"/offlinePayment-Edit\":false,\"/offlinePayment-Delete\":false,\"/task-monitoring-list\":true,\"/alerts-list\":true,\"/review-list\":false}",
+        "permissions": "{\"showOnChangeModule\":false,\"defaultPageMapping\":\"/location-AddNew\",\"isLoodiscovery\":false,\"selectedModule\":1}",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEyMDE5LCJyb2xlX2lkIjoxMywiaWF0IjoxNzgwNTY5MDU5LCJuYmYiOjE3ODA1NjkwNTksImV4cCI6MTc4ODM0NTA1OSwiaXNzIjoiaHR0cHM6Ly93b2xvby52ZXJpZmlub3cuY29tL2FwaS92MS9sb2dpbiIsInN1YiI6IjExMjAxOSIsImp0aSI6IkFCQ0RFRkdISUpLIn0.L8GsoshL4OeSEDy3Ldsa3tdubHkROl1rfmJLO906-RM",
+        "user_id": 112019,
+        "medusa_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMUtUOTBZVDVNVlZRN1hQMjhKUjc4MVQyMiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFLVDkwWVQ0R0Q1NkQzMzhSV1RQMTk2QVIiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxS1Q5MFlUNU1WVlE3WFAyOEpSNzgxVDIyIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3ODA1NjkwNTksImV4cCI6MTc4MDU3MjY1OX0.NQGeWHvaIJlkZkHKsy6TJ2RDd7YO7Wdk-W_rZw5id4c",
+        "region_id": "reg_01JPH693TAM20TXZEJNBJ5QBV4",
+        "cart_id": "cart_01KT90YTCPMGBG3F130HRY14QR",
+        "medusa_sync_status": "ok"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:59 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 201<br><br><b>RESPONSE TIME:</b> 211 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1014,
+        "client_type_id": 11,
+        "client_name": null,
+        "status": true,
+        "created_at": "2026-06-04T09:55:44.487Z",
+        "updated_at": "2026-06-04T10:30:58.690Z",
+        "client_user_id": 112019,
+        "plan_id": null,
+        "expiry_date": "2026-09-02T09:55:44.486Z",
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "email": null,
+        "mobile": "2228800021",
+        "org_name": null,
+        "woloo_points": 100,
+        "requires_task_image": true
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:00:59 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 200 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "client": {
+            "label": "2228800021",
+            "value": 1014
+        },
+        "checkpoints": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "isOnboardComplete": true,
+        "facility_ref": null
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:00 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 209 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "total": 1,
+        "facilities": [
+            {
+                "id": 1692,
+                "block_name": "BLD001",
+                "block_id": 1519,
+                "location_name": "Vellore",
+                "floor_number": 0,
+                "client_name": null,
+                "facility_name": "Hyna Home1",
+                "facility_type": "Home",
+                "description": "Facility containing 1 washroom",
+                "shift_ids": null,
+                "wah_score": "0.00",
+                "status": true,
+                "no_of_booths": 0,
+                "created_at": "2026-06-04T09:55:46.224Z",
+                "updated_at": "2026-06-04T09:55:46.224Z",
+                "cluster_id": 810,
+                "shifts": [
+                    {
+                        "end_time": "0:0:0",
+                        "shift_id": 985,
+                        "shift_name": "SFT001 (12:00:00 - 0:0:0)",
+                        "start_time": "12:00:00"
+                    }
+                ],
+                "subscription_status": "inactive",
+                "plan_id": null,
+                "plan_name": null,
+                "isFutureSubscription": false,
+                "isFreeTrial": true,
+                "total": "1"
+            }
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:00 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 193 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "data": [
+            {
+                "id": 1829,
+                "role_id": 1,
+                "name": "Dina",
+                "mobile": "2228800023",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 810,
+                "cluster_name": "CLUST001 (2228800021)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1903,
+                        "end_time": "2026-06-04T23:50:00",
+                        "start_time": "2026-06-04T23:00:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1904,
+                        "end_time": "2026-06-04T23:00:00",
+                        "start_time": "2026-06-04T22:10:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1905,
+                        "end_time": "2026-06-04T20:15:00",
+                        "start_time": "2026-06-04T20:00:00",
+                        "task_names": [
+                            "Toilet Cleaning"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    }
+                ],
+                "total": 1,
+                "isClientIsSupervisor": false,
+                "isPresent": true
+            }
+        ],
+        "total": 1
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:01 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 201<br><br><b>RESPONSE TIME:</b> 709 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "client_id": 1014,
+        "facility_id": 1692,
+        "location_id": 1439,
+        "cluster_id": 810,
+        "janitor_ids": [
+            1830
+        ],
+        "janitor_ref_map": {
+            "j1": 1830,
+            "j2": 1829
+        },
+        "shift_id": 985,
+        "task_template_ids": [
+            "1914",
+            "1915"
+        ],
+        "auto_task_mapping_rows": 2
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:01:01 pm</td>
+        <td>
+          Client Task Assign flow completed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>4:01:01 pm</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">clientTaskSetupTest</p>
+            <p class="text-sm">
+              <span>4:01:01 pm</span> / <span>00:00:02:111</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">clientTaskSetupTest</h5>
+<span class='badge badge-success'>06.04.2026 4:01:01 pm</span>
+<span class='badge badge-danger'>06.04.2026 4:01:03 pm</span>
+<span class='badge badge-default'>00:00:02:111</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:01 pm</td>
+        <td>
+          Starting Task Assignment flow
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:01 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/clients/getLoginUserRole<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>{Content-Type=application/json}</pre><br><b>REQUEST BODY:</b><pre>{"mobileno":2228800021}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:01 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 203 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "role": "client"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:01 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 388 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "request_id": "1f3ce026-1e4b-465f-8c2f-fa5cf4901169"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:02 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 408 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "id": 112019,
+        "name": null,
+        "role_id": 13,
+        "email": null,
+        "mobile": "2228800021",
+        "shop_password": "d2ed0aaa30dded666188f615b1bc9714:d3b39706908ee117bbc0b74c84945f1f",
+        "isRegister": 1,
+        "pincode": null,
+        "city": null,
+        "address": null,
+        "woloo_id": null,
+        "host_facility": null,
+        "host_location": null,
+        "host_city": null,
+        "lat": null,
+        "lng": null,
+        "facility_type": "3",
+        "rolesAccess": "{\"/woloos\":false,\"/woloos-View\":false,\"/woloos-Edit\":false,\"/woloos-AddNew\":false,\"/woloos-Import\":false,\"/woloos-Delete\":false,\"/woloos-QRCode\":false,\"/woloos/bulk-upload/track/:jobId\":false,\"/woloos/bulk-upload/history\":false,\"/users\":false,\"/users-Edit\":false,\"/users-View\":false,\"/users-AddNew\":false,\"/users-BulkDelete\":false,\"/users-Delete\":false,\"/corporates\":false,\"/corporates-AddNew\":false,\"/corporates-Edit\":false,\"/corporates-View\":false,\"/corporates-BulkDelete\":false,\"/corporates-Delete\":false,\"/subscription\":false,\"/subscription-Edit\":false,\"/subscription-View\":false,\"/subscription-AddNew\":false,\"/subscription-BulkDelete\":false,\"/subscription-Delete\":false,\"/voucher\":false,\"/voucher-Edit\":false,\"/voucher-View\":false,\"/voucher-AddNew\":false,\"/voucher-Uses\":false,\"/voucher-BulkDelete\":false,\"/voucher-Delete\":false,\"/voucher-Export\":false,\"/voucher-Upload\":false,\"/voucher-Download\":false,\"/setting\":false,\"/admin\":false,\"/general\":false,\"/site\":false,\"/review\":false,\"/franchise\":false,\"/franchise-Edit\":false,\"/franchise-View\":false,\"/franchise-AddNew\":false,\"/franchise-Delete\":false,\"/transaction\":false,\"/reports\":false,\"/reports/preview\":false,\"/userReport\":false,\"/subscriptionReport\":false,\"/referrerReport\":false,\"/referrerHistoryReport\":false,\"/voucherReport\":false,\"/loyaltyReport\":false,\"/userReport-Export\":false,\"/subscriptionReport-Export\":false,\"/referrerReport-Export\":false,\"/referrerHistoryReport-Export\":false,\"/voucherReport-Export\":false,\"/loyaltyReport-Export\":false,\"/wolooRating\":false,\"/userOffer\":false,\"/userOffer-AddNew\":false,\"/userOffer-Edit\":false,\"/userOffer-View\":false,\"/userOffer-Delete\":false,\"/activeBlogs\":false,\"/activeBlogs-AddNew\":false,\"/activeBlogs-Edit\":false,\"/activeBlogs-Delete\":false,\"/blogCategory\":false,\"/blogCategory-AddNew\":false,\"/blogCategory-Edit\":false,\"/blogCategory-Delete\":false,\"/blogSubCategory\":false,\"/blogSubCategory-Edit\":false,\"/blogSubCategory-View\":false,\"/blogSubCategory-AddNew\":false,\"/blogSubCategory-Delete\":false,\"/client\":true,\"/client-Edit\":true,\"/client-AddNew\":false,\"/client-Delete\":false,\"/client-Onboard\":false,\"/location\":true,\"/location-Edit\":true,\"/location-AddNew\":true,\"/location-Delete\":true,\"/block\":true,\"/block-Edit\":true,\"/block-AddNew\":true,\"/block-Delete\":true,\"/facility\":true,\"/facility-Edit\":true,\"/facility-AddNew\":true,\"/facility-Delete\":true,\"/facility-Import\":true,\"/cluster\":true,\"/cluster-AddNew\":true,\"/cluster-Edit\":true,\"/cluster-Delete\":true,\"/booth\":true,\"/shift\":true,\"/shift-Edit\":true,\"/shift-AddNew\":true,\"/shift-Delete\":true,\"/task_checklist\":true,\"/task_checklist-AddNew\":true,\"/task_checklist-Edit\":true,\"/task_checklist-Delete\":true,\"/task_template\":true,\"/task_template-AddNew\":true,\"/task_template-Edit\":true,\"/task_template-Delete\":true,\"/templateMap\":true,\"/templateMap-AddNew\":true,\"/templateMap-Edit\":true,\"/templateMap-Delete\":true,\"/templateMap-Import\":true,\"/janitor\":true,\"/janitor-AddNew\":true,\"/janitor-Edit\":true,\"/janitor-Delete\":true,\"/supervisor\":true,\"/supervisor-AddNew\":true,\"/supervisor-Edit\":true,\"/supervisor-Delete\":true,\"/iotDevice\":true,\"/iotDevice-AddNew\":false,\"/iotDevice-Edit\":false,\"/iotDevice-Delete\":false,\"/dashboard_task\":false,\"/subscriptionPlans\":false,\"/plan\":false,\"/plan-AddNew\":false,\"/plan-Delete\":false,\"/addon\":false,\"/addon-AddNew\":false,\"/addon-Delete\":false,\"/iotData\":true,\"/accessDenied\":true,\"/subscriptionSetting\":false,\"/route\":true,\"/dashboard\":true,\"/facilityManager\":true,\"/facilityManager-AddNew\":true,\"/rbac\":false,\"/rbac-roleAdd\":false,\"/rbac-roleEdit\":false,\"/rbac-roleDelete\":false,\"/orders\":false,\"/hostOffer\":false,\"/hostOffer-Edit\":false,\"/hostOffer-AddNew\":false,\"/hostOffer-View\":false,\"/hostOffer-delete\":false,\"/upgrade\":false,\"/landing\":true,\"/offlinePayment\":false,\"/offlinePayment-AddNew\":false,\"/offlinePayment-Edit\":false,\"/offlinePayment-Delete\":false,\"/task-monitoring-list\":true,\"/alerts-list\":true,\"/review-list\":false}",
+        "permissions": "{\"showOnChangeModule\":false,\"defaultPageMapping\":\"/location-AddNew\",\"isLoodiscovery\":false,\"selectedModule\":1}",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEyMDE5LCJyb2xlX2lkIjoxMywiaWF0IjoxNzgwNTY5MDYyLCJuYmYiOjE3ODA1NjkwNjIsImV4cCI6MTc4ODM0NTA2MiwiaXNzIjoiaHR0cHM6Ly93b2xvby52ZXJpZmlub3cuY29tL2FwaS92MS9sb2dpbiIsInN1YiI6IjExMjAxOSIsImp0aSI6IkFCQ0RFRkdISUpLIn0.QhyHfTnVP8_t9ZRTag8jcvilxQ2SGl40b7Q8AB0YVMw",
+        "user_id": 112019,
+        "medusa_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMUtUOTBZVDVNVlZRN1hQMjhKUjc4MVQyMiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFLVDkwWVQ0R0Q1NkQzMzhSV1RQMTk2QVIiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxS1Q5MFlUNU1WVlE3WFAyOEpSNzgxVDIyIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3ODA1NjkwNjIsImV4cCI6MTc4MDU3MjY2Mn0.2zRGR-ItlC1LHYvegKhC1PAatmryNq3HfZ2NjngZs4Q",
+        "region_id": "reg_01JPH693TAM20TXZEJNBJ5QBV4",
+        "cart_id": "cart_01KT90YTCPMGBG3F130HRY14QR",
+        "medusa_sync_status": "ok"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:02 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 201<br><br><b>RESPONSE TIME:</b> 172 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1014,
+        "client_type_id": 11,
+        "client_name": null,
+        "status": true,
+        "created_at": "2026-06-04T09:55:44.487Z",
+        "updated_at": "2026-06-04T10:31:01.313Z",
+        "client_user_id": 112019,
+        "plan_id": null,
+        "expiry_date": "2026-09-02T09:55:44.486Z",
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "email": null,
+        "mobile": "2228800021",
+        "org_name": null,
+        "woloo_points": 100,
+        "requires_task_image": true
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:02 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 218 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "client": {
+            "label": "2228800021",
+            "value": 1014
+        },
+        "checkpoints": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "isOnboardComplete": true,
+        "facility_ref": null
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:02 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 209 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "total": 1,
+        "facilities": [
+            {
+                "id": 1692,
+                "block_name": "BLD001",
+                "block_id": 1519,
+                "location_name": "Vellore",
+                "floor_number": 0,
+                "client_name": null,
+                "facility_name": "Hyna Home1",
+                "facility_type": "Home",
+                "description": "Facility containing 1 washroom",
+                "shift_ids": null,
+                "wah_score": "0.00",
+                "status": true,
+                "no_of_booths": 0,
+                "created_at": "2026-06-04T09:55:46.224Z",
+                "updated_at": "2026-06-04T09:55:46.224Z",
+                "cluster_id": 810,
+                "shifts": [
+                    {
+                        "end_time": "0:0:0",
+                        "shift_id": 985,
+                        "shift_name": "SFT001 (12:00:00 - 0:0:0)",
+                        "start_time": "12:00:00"
+                    }
+                ],
+                "subscription_status": "inactive",
+                "plan_id": null,
+                "plan_name": null,
+                "isFutureSubscription": false,
+                "isFreeTrial": true,
+                "total": "1"
+            }
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:02 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 189 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "data": [
+            {
+                "id": 1830,
+                "role_id": 1,
+                "name": "vijay",
+                "mobile": "2228800024",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 810,
+                "cluster_name": "CLUST001 (2228800021)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1906,
+                        "end_time": "2026-06-04T23:15:00",
+                        "start_time": "2026-06-04T23:00:00",
+                        "task_names": [
+                            "Toilet Cleaning"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    }
+                ],
+                "total": 2,
+                "isClientIsSupervisor": false,
+                "isPresent": false
+            },
+            {
+                "id": 1829,
+                "role_id": 1,
+                "name": "Dina",
+                "mobile": "2228800023",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 810,
+                "cluster_name": "CLUST001 (2228800021)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1903,
+                        "end_time": "2026-06-04T23:50:00",
+                        "start_time": "2026-06-04T23:00:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1904,
+                        "end_time": "2026-06-04T23:00:00",
+                        "start_time": "2026-06-04T22:10:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1905,
+                        "end_time": "2026-06-04T20:15:00",
+                        "start_time": "2026-06-04T20:00:00",
+                        "task_names": [
+                            "Toilet Cleaning"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1907,
+                        "end_time": "2026-06-04T17:00:00",
+                        "start_time": "2026-06-04T16:10:00",
+                        "task_names": [
+                            "Toilet Cleaning"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    }
+                ],
+                "total": 2,
+                "isClientIsSupervisor": false,
+                "isPresent": true
+            }
+        ],
+        "total": 2
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:03 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 400<br><br><b>RESPONSE TIME:</b> 169 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "message": "Mobile number 2228800024 is already registered.",
+    "success": false,
+    "result": [
+        
+    ]
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>4:01:03 pm</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.AssertionError: Client setup API failed expected [201] but found [400]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1419)
+	at org.testng.Assert.assertEquals(Assert.java:1383)
+	at utils.ApiUtils.clientFullSetupTask(ApiUtils.java:393)
+	at workflow.ClientTaskAssignmentFlow.executeTask(ClientTaskAssignmentFlow.java:98)
+	at clientApiFlowTest.TaskAssignmentFlowTest.clientTaskSetupTest(TaskAssignmentFlowTest.java:34)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">clientTaskSetupTest</p>
+            <p class="text-sm">
+              <span>4:01:03 pm</span> / <span>00:00:01:886</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">clientTaskSetupTest</h5>
+<span class='badge badge-success'>06.04.2026 4:01:03 pm</span>
+<span class='badge badge-danger'>06.04.2026 4:01:05 pm</span>
+<span class='badge badge-default'>00:00:01:886</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:03 pm</td>
+        <td>
+          Starting Task Assignment flow
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:03 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/clients/getLoginUserRole<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>{Content-Type=application/json}</pre><br><b>REQUEST BODY:</b><pre>{"mobileno":2228800011}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:03 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 168 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "role": "client"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:03 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 344 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "request_id": "ab20917c-bd65-4dfb-a589-99f0ea1cfbcb"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:04 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 487 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "id": 112018,
+        "name": null,
+        "role_id": 13,
+        "email": null,
+        "mobile": "2228800011",
+        "shop_password": "160a251843817979609b509ad7a2000f:31a5c08cd7942102d048ef783e8d72a1",
+        "isRegister": 1,
+        "pincode": null,
+        "city": null,
+        "address": null,
+        "woloo_id": null,
+        "host_facility": null,
+        "host_location": null,
+        "host_city": null,
+        "lat": null,
+        "lng": null,
+        "facility_type": "3",
+        "rolesAccess": "{\"/woloos\":false,\"/woloos-View\":false,\"/woloos-Edit\":false,\"/woloos-AddNew\":false,\"/woloos-Import\":false,\"/woloos-Delete\":false,\"/woloos-QRCode\":false,\"/woloos/bulk-upload/track/:jobId\":false,\"/woloos/bulk-upload/history\":false,\"/users\":false,\"/users-Edit\":false,\"/users-View\":false,\"/users-AddNew\":false,\"/users-BulkDelete\":false,\"/users-Delete\":false,\"/corporates\":false,\"/corporates-AddNew\":false,\"/corporates-Edit\":false,\"/corporates-View\":false,\"/corporates-BulkDelete\":false,\"/corporates-Delete\":false,\"/subscription\":false,\"/subscription-Edit\":false,\"/subscription-View\":false,\"/subscription-AddNew\":false,\"/subscription-BulkDelete\":false,\"/subscription-Delete\":false,\"/voucher\":false,\"/voucher-Edit\":false,\"/voucher-View\":false,\"/voucher-AddNew\":false,\"/voucher-Uses\":false,\"/voucher-BulkDelete\":false,\"/voucher-Delete\":false,\"/voucher-Export\":false,\"/voucher-Upload\":false,\"/voucher-Download\":false,\"/setting\":false,\"/admin\":false,\"/general\":false,\"/site\":false,\"/review\":false,\"/franchise\":false,\"/franchise-Edit\":false,\"/franchise-View\":false,\"/franchise-AddNew\":false,\"/franchise-Delete\":false,\"/transaction\":false,\"/reports\":false,\"/reports/preview\":false,\"/userReport\":false,\"/subscriptionReport\":false,\"/referrerReport\":false,\"/referrerHistoryReport\":false,\"/voucherReport\":false,\"/loyaltyReport\":false,\"/userReport-Export\":false,\"/subscriptionReport-Export\":false,\"/referrerReport-Export\":false,\"/referrerHistoryReport-Export\":false,\"/voucherReport-Export\":false,\"/loyaltyReport-Export\":false,\"/wolooRating\":false,\"/userOffer\":false,\"/userOffer-AddNew\":false,\"/userOffer-Edit\":false,\"/userOffer-View\":false,\"/userOffer-Delete\":false,\"/activeBlogs\":false,\"/activeBlogs-AddNew\":false,\"/activeBlogs-Edit\":false,\"/activeBlogs-Delete\":false,\"/blogCategory\":false,\"/blogCategory-AddNew\":false,\"/blogCategory-Edit\":false,\"/blogCategory-Delete\":false,\"/blogSubCategory\":false,\"/blogSubCategory-Edit\":false,\"/blogSubCategory-View\":false,\"/blogSubCategory-AddNew\":false,\"/blogSubCategory-Delete\":false,\"/client\":true,\"/client-Edit\":true,\"/client-AddNew\":false,\"/client-Delete\":false,\"/client-Onboard\":false,\"/location\":true,\"/location-Edit\":true,\"/location-AddNew\":true,\"/location-Delete\":true,\"/block\":true,\"/block-Edit\":true,\"/block-AddNew\":true,\"/block-Delete\":true,\"/facility\":true,\"/facility-Edit\":true,\"/facility-AddNew\":true,\"/facility-Delete\":true,\"/facility-Import\":true,\"/cluster\":true,\"/cluster-AddNew\":true,\"/cluster-Edit\":true,\"/cluster-Delete\":true,\"/booth\":true,\"/shift\":true,\"/shift-Edit\":true,\"/shift-AddNew\":true,\"/shift-Delete\":true,\"/task_checklist\":true,\"/task_checklist-AddNew\":true,\"/task_checklist-Edit\":true,\"/task_checklist-Delete\":true,\"/task_template\":true,\"/task_template-AddNew\":true,\"/task_template-Edit\":true,\"/task_template-Delete\":true,\"/templateMap\":true,\"/templateMap-AddNew\":true,\"/templateMap-Edit\":true,\"/templateMap-Delete\":true,\"/templateMap-Import\":true,\"/janitor\":true,\"/janitor-AddNew\":true,\"/janitor-Edit\":true,\"/janitor-Delete\":true,\"/supervisor\":true,\"/supervisor-AddNew\":true,\"/supervisor-Edit\":true,\"/supervisor-Delete\":true,\"/iotDevice\":true,\"/iotDevice-AddNew\":false,\"/iotDevice-Edit\":false,\"/iotDevice-Delete\":false,\"/dashboard_task\":false,\"/subscriptionPlans\":false,\"/plan\":false,\"/plan-AddNew\":false,\"/plan-Delete\":false,\"/addon\":false,\"/addon-AddNew\":false,\"/addon-Delete\":false,\"/iotData\":true,\"/accessDenied\":true,\"/subscriptionSetting\":false,\"/route\":true,\"/dashboard\":true,\"/facilityManager\":true,\"/facilityManager-AddNew\":true,\"/rbac\":false,\"/rbac-roleAdd\":false,\"/rbac-roleEdit\":false,\"/rbac-roleDelete\":false,\"/orders\":false,\"/hostOffer\":false,\"/hostOffer-Edit\":false,\"/hostOffer-AddNew\":false,\"/hostOffer-View\":false,\"/hostOffer-delete\":false,\"/upgrade\":false,\"/landing\":true,\"/offlinePayment\":false,\"/offlinePayment-AddNew\":false,\"/offlinePayment-Edit\":false,\"/offlinePayment-Delete\":false,\"/task-monitoring-list\":true,\"/alerts-list\":true,\"/review-list\":false}",
+        "permissions": "{\"showOnChangeModule\":false,\"defaultPageMapping\":\"/location-AddNew\",\"isLoodiscovery\":false,\"selectedModule\":1}",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEyMDE4LCJyb2xlX2lkIjoxMywiaWF0IjoxNzgwNTY5MDY0LCJuYmYiOjE3ODA1NjkwNjQsImV4cCI6MTc4ODM0NTA2NCwiaXNzIjoiaHR0cHM6Ly93b2xvby52ZXJpZmlub3cuY29tL2FwaS92MS9sb2dpbiIsInN1YiI6IjExMjAxOCIsImp0aSI6IkFCQ0RFRkdISUpLIn0.EMsS239s-xqKzUuujQo9cfyOxb04cd3p_IEpSL_xDT4",
+        "user_id": 112018,
+        "medusa_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMUtUOTBZSlE2UlkyR1RSQUM4UktWVE0yWCIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFLVDkwWUpOVjZGM1pRNkM5NVFBN0E1SEEiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxS1Q5MFlKUTZSWTJHVFJBQzhSS1ZUTTJYIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3ODA1NjkwNjQsImV4cCI6MTc4MDU3MjY2NH0.tB0rxqOzOf3fQmwL1vXToP2uLK6Li7GUpwn8FfO-FW8",
+        "region_id": "reg_01JPH693TAM20TXZEJNBJ5QBV4",
+        "cart_id": "cart_01KT90YJYH3W8918NFSVH8EKH8",
+        "medusa_sync_status": "ok"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:04 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 201<br><br><b>RESPONSE TIME:</b> 186 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1013,
+        "client_type_id": 11,
+        "client_name": null,
+        "status": true,
+        "created_at": "2026-06-04T09:55:37.116Z",
+        "updated_at": "2026-06-04T09:55:40.356Z",
+        "client_user_id": 112018,
+        "plan_id": null,
+        "expiry_date": "2026-09-02T09:55:37.115Z",
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "email": null,
+        "mobile": "2228800011",
+        "org_name": null,
+        "woloo_points": 100,
+        "requires_task_image": true
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:04 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 172 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "client": {
+            "label": "2228800011",
+            "value": 1013
+        },
+        "checkpoints": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "isOnboardComplete": true,
+        "facility_ref": null
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:04 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 189 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "total": 1,
+        "facilities": [
+            {
+                "id": 1691,
+                "block_name": "BLD001",
+                "block_id": 1518,
+                "location_name": "Vellore",
+                "floor_number": 0,
+                "client_name": null,
+                "facility_name": "Hyna Home1",
+                "facility_type": "Home",
+                "description": "Facility containing 1 washroom",
+                "shift_ids": null,
+                "wah_score": "0.00",
+                "status": true,
+                "no_of_booths": 0,
+                "created_at": "2026-06-04T09:55:39.635Z",
+                "updated_at": "2026-06-04T09:55:39.635Z",
+                "cluster_id": 809,
+                "shifts": [
+                    {
+                        "end_time": "0:0:0",
+                        "shift_id": 984,
+                        "shift_name": "SFT001 (12:00:00 - 0:0:0)",
+                        "start_time": "12:00:00"
+                    }
+                ],
+                "subscription_status": "inactive",
+                "plan_id": null,
+                "plan_name": null,
+                "isFutureSubscription": false,
+                "isFreeTrial": true,
+                "total": "1"
+            }
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:05 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 199 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "data": [
+            {
+                "id": 1827,
+                "role_id": 1,
+                "name": "Dina",
+                "mobile": "2228800012",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 809,
+                "cluster_name": "CLUST001 (2228800011)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1901,
+                        "end_time": "2026-06-04T23:50:00",
+                        "start_time": "2026-06-04T23:00:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1902,
+                        "end_time": "2026-06-04T23:00:00",
+                        "start_time": "2026-06-04T22:10:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    }
+                ],
+                "total": 1,
+                "isClientIsSupervisor": false,
+                "isPresent": true
+            }
+        ],
+        "total": 1
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>4:01:05 pm</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.NumberFormatException: For input string: "2228800011"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:588)
+	at java.base/java.lang.Integer.parseInt(Integer.java:685)
+	at factory.ClientFullSetupRequestTaskFactory.create(ClientFullSetupRequestTaskFactory.java:57)
+	at utils.ApiUtils.clientFullSetupTask(ApiUtils.java:381)
+	at workflow.ClientTaskAssignmentFlow.executeTask(ClientTaskAssignmentFlow.java:98)
+	at clientApiFlowTest.TaskAssignmentFlowTest.clientTaskSetupTest(TaskAssignmentFlowTest.java:34)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">clientTaskSetupTest</p>
+            <p class="text-sm">
+              <span>4:01:05 pm</span> / <span>00:00:01:913</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">clientTaskSetupTest</h5>
+<span class='badge badge-success'>06.04.2026 4:01:05 pm</span>
+<span class='badge badge-danger'>06.04.2026 4:01:06 pm</span>
+<span class='badge badge-default'>00:00:01:913</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:05 pm</td>
+        <td>
+          Starting Task Assignment flow
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:05 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/clients/getLoginUserRole<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>{Content-Type=application/json}</pre><br><b>REQUEST BODY:</b><pre>{"mobileno":2228800011}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:05 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 226 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "role": "client"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:05 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 389 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "request_id": "860289bf-bf62-4a01-b7a8-9c08cbdb613a"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:06 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 403 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "id": 112018,
+        "name": null,
+        "role_id": 13,
+        "email": null,
+        "mobile": "2228800011",
+        "shop_password": "160a251843817979609b509ad7a2000f:31a5c08cd7942102d048ef783e8d72a1",
+        "isRegister": 1,
+        "pincode": null,
+        "city": null,
+        "address": null,
+        "woloo_id": null,
+        "host_facility": null,
+        "host_location": null,
+        "host_city": null,
+        "lat": null,
+        "lng": null,
+        "facility_type": "3",
+        "rolesAccess": "{\"/woloos\":false,\"/woloos-View\":false,\"/woloos-Edit\":false,\"/woloos-AddNew\":false,\"/woloos-Import\":false,\"/woloos-Delete\":false,\"/woloos-QRCode\":false,\"/woloos/bulk-upload/track/:jobId\":false,\"/woloos/bulk-upload/history\":false,\"/users\":false,\"/users-Edit\":false,\"/users-View\":false,\"/users-AddNew\":false,\"/users-BulkDelete\":false,\"/users-Delete\":false,\"/corporates\":false,\"/corporates-AddNew\":false,\"/corporates-Edit\":false,\"/corporates-View\":false,\"/corporates-BulkDelete\":false,\"/corporates-Delete\":false,\"/subscription\":false,\"/subscription-Edit\":false,\"/subscription-View\":false,\"/subscription-AddNew\":false,\"/subscription-BulkDelete\":false,\"/subscription-Delete\":false,\"/voucher\":false,\"/voucher-Edit\":false,\"/voucher-View\":false,\"/voucher-AddNew\":false,\"/voucher-Uses\":false,\"/voucher-BulkDelete\":false,\"/voucher-Delete\":false,\"/voucher-Export\":false,\"/voucher-Upload\":false,\"/voucher-Download\":false,\"/setting\":false,\"/admin\":false,\"/general\":false,\"/site\":false,\"/review\":false,\"/franchise\":false,\"/franchise-Edit\":false,\"/franchise-View\":false,\"/franchise-AddNew\":false,\"/franchise-Delete\":false,\"/transaction\":false,\"/reports\":false,\"/reports/preview\":false,\"/userReport\":false,\"/subscriptionReport\":false,\"/referrerReport\":false,\"/referrerHistoryReport\":false,\"/voucherReport\":false,\"/loyaltyReport\":false,\"/userReport-Export\":false,\"/subscriptionReport-Export\":false,\"/referrerReport-Export\":false,\"/referrerHistoryReport-Export\":false,\"/voucherReport-Export\":false,\"/loyaltyReport-Export\":false,\"/wolooRating\":false,\"/userOffer\":false,\"/userOffer-AddNew\":false,\"/userOffer-Edit\":false,\"/userOffer-View\":false,\"/userOffer-Delete\":false,\"/activeBlogs\":false,\"/activeBlogs-AddNew\":false,\"/activeBlogs-Edit\":false,\"/activeBlogs-Delete\":false,\"/blogCategory\":false,\"/blogCategory-AddNew\":false,\"/blogCategory-Edit\":false,\"/blogCategory-Delete\":false,\"/blogSubCategory\":false,\"/blogSubCategory-Edit\":false,\"/blogSubCategory-View\":false,\"/blogSubCategory-AddNew\":false,\"/blogSubCategory-Delete\":false,\"/client\":true,\"/client-Edit\":true,\"/client-AddNew\":false,\"/client-Delete\":false,\"/client-Onboard\":false,\"/location\":true,\"/location-Edit\":true,\"/location-AddNew\":true,\"/location-Delete\":true,\"/block\":true,\"/block-Edit\":true,\"/block-AddNew\":true,\"/block-Delete\":true,\"/facility\":true,\"/facility-Edit\":true,\"/facility-AddNew\":true,\"/facility-Delete\":true,\"/facility-Import\":true,\"/cluster\":true,\"/cluster-AddNew\":true,\"/cluster-Edit\":true,\"/cluster-Delete\":true,\"/booth\":true,\"/shift\":true,\"/shift-Edit\":true,\"/shift-AddNew\":true,\"/shift-Delete\":true,\"/task_checklist\":true,\"/task_checklist-AddNew\":true,\"/task_checklist-Edit\":true,\"/task_checklist-Delete\":true,\"/task_template\":true,\"/task_template-AddNew\":true,\"/task_template-Edit\":true,\"/task_template-Delete\":true,\"/templateMap\":true,\"/templateMap-AddNew\":true,\"/templateMap-Edit\":true,\"/templateMap-Delete\":true,\"/templateMap-Import\":true,\"/janitor\":true,\"/janitor-AddNew\":true,\"/janitor-Edit\":true,\"/janitor-Delete\":true,\"/supervisor\":true,\"/supervisor-AddNew\":true,\"/supervisor-Edit\":true,\"/supervisor-Delete\":true,\"/iotDevice\":true,\"/iotDevice-AddNew\":false,\"/iotDevice-Edit\":false,\"/iotDevice-Delete\":false,\"/dashboard_task\":false,\"/subscriptionPlans\":false,\"/plan\":false,\"/plan-AddNew\":false,\"/plan-Delete\":false,\"/addon\":false,\"/addon-AddNew\":false,\"/addon-Delete\":false,\"/iotData\":true,\"/accessDenied\":true,\"/subscriptionSetting\":false,\"/route\":true,\"/dashboard\":true,\"/facilityManager\":true,\"/facilityManager-AddNew\":true,\"/rbac\":false,\"/rbac-roleAdd\":false,\"/rbac-roleEdit\":false,\"/rbac-roleDelete\":false,\"/orders\":false,\"/hostOffer\":false,\"/hostOffer-Edit\":false,\"/hostOffer-AddNew\":false,\"/hostOffer-View\":false,\"/hostOffer-delete\":false,\"/upgrade\":false,\"/landing\":true,\"/offlinePayment\":false,\"/offlinePayment-AddNew\":false,\"/offlinePayment-Edit\":false,\"/offlinePayment-Delete\":false,\"/task-monitoring-list\":true,\"/alerts-list\":true,\"/review-list\":false}",
+        "permissions": "{\"showOnChangeModule\":false,\"defaultPageMapping\":\"/location-AddNew\",\"isLoodiscovery\":false,\"selectedModule\":1}",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEyMDE4LCJyb2xlX2lkIjoxMywiaWF0IjoxNzgwNTY5MDY2LCJuYmYiOjE3ODA1NjkwNjYsImV4cCI6MTc4ODM0NTA2NiwiaXNzIjoiaHR0cHM6Ly93b2xvby52ZXJpZmlub3cuY29tL2FwaS92MS9sb2dpbiIsInN1YiI6IjExMjAxOCIsImp0aSI6IkFCQ0RFRkdISUpLIn0.C693fC09mBC7Z4TepM4HLZ0M5hX_zQEq7GyQsmhhVls",
+        "user_id": 112018,
+        "medusa_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMUtUOTBZSlE2UlkyR1RSQUM4UktWVE0yWCIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFLVDkwWUpOVjZGM1pRNkM5NVFBN0E1SEEiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxS1Q5MFlKUTZSWTJHVFJBQzhSS1ZUTTJYIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3ODA1NjkwNjYsImV4cCI6MTc4MDU3MjY2Nn0.bxjuxdXYKW6ygE8L4NiunldYaPtoS8uTiIxhh6rzVR0",
+        "region_id": "reg_01JPH693TAM20TXZEJNBJ5QBV4",
+        "cart_id": "cart_01KT90YJYH3W8918NFSVH8EKH8",
+        "medusa_sync_status": "ok"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:06 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 201<br><br><b>RESPONSE TIME:</b> 202 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1013,
+        "client_type_id": 11,
+        "client_name": null,
+        "status": true,
+        "created_at": "2026-06-04T09:55:37.116Z",
+        "updated_at": "2026-06-04T09:55:40.356Z",
+        "client_user_id": 112018,
+        "plan_id": null,
+        "expiry_date": "2026-09-02T09:55:37.115Z",
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "email": null,
+        "mobile": "2228800011",
+        "org_name": null,
+        "woloo_points": 100,
+        "requires_task_image": true
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:06 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 194 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "client": {
+            "label": "2228800011",
+            "value": 1013
+        },
+        "checkpoints": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "isOnboardComplete": true,
+        "facility_ref": null
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:06 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 164 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "total": 1,
+        "facilities": [
+            {
+                "id": 1691,
+                "block_name": "BLD001",
+                "block_id": 1518,
+                "location_name": "Vellore",
+                "floor_number": 0,
+                "client_name": null,
+                "facility_name": "Hyna Home1",
+                "facility_type": "Home",
+                "description": "Facility containing 1 washroom",
+                "shift_ids": null,
+                "wah_score": "0.00",
+                "status": true,
+                "no_of_booths": 0,
+                "created_at": "2026-06-04T09:55:39.635Z",
+                "updated_at": "2026-06-04T09:55:39.635Z",
+                "cluster_id": 809,
+                "shifts": [
+                    {
+                        "end_time": "0:0:0",
+                        "shift_id": 984,
+                        "shift_name": "SFT001 (12:00:00 - 0:0:0)",
+                        "start_time": "12:00:00"
+                    }
+                ],
+                "subscription_status": "inactive",
+                "plan_id": null,
+                "plan_name": null,
+                "isFutureSubscription": false,
+                "isFreeTrial": true,
+                "total": "1"
+            }
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:06 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 194 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "data": [
+            {
+                "id": 1827,
+                "role_id": 1,
+                "name": "Dina",
+                "mobile": "2228800012",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 809,
+                "cluster_name": "CLUST001 (2228800011)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1901,
+                        "end_time": "2026-06-04T23:50:00",
+                        "start_time": "2026-06-04T23:00:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1902,
+                        "end_time": "2026-06-04T23:00:00",
+                        "start_time": "2026-06-04T22:10:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    }
+                ],
+                "total": 1,
+                "isClientIsSupervisor": false,
+                "isPresent": true
+            }
+        ],
+        "total": 1
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>4:01:06 pm</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.NumberFormatException: For input string: "2228800011"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:588)
+	at java.base/java.lang.Integer.parseInt(Integer.java:685)
+	at factory.ClientFullSetupRequestTaskFactory.create(ClientFullSetupRequestTaskFactory.java:57)
+	at utils.ApiUtils.clientFullSetupTask(ApiUtils.java:381)
+	at workflow.ClientTaskAssignmentFlow.executeTask(ClientTaskAssignmentFlow.java:98)
+	at clientApiFlowTest.TaskAssignmentFlowTest.clientTaskSetupTest(TaskAssignmentFlowTest.java:34)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="6"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">clientTaskSetupTest</p>
+            <p class="text-sm">
+              <span>4:01:06 pm</span> / <span>00:00:01:837</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">clientTaskSetupTest</h5>
+<span class='badge badge-success'>06.04.2026 4:01:06 pm</span>
+<span class='badge badge-danger'>06.04.2026 4:01:08 pm</span>
+<span class='badge badge-default'>00:00:01:837</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:06 pm</td>
+        <td>
+          Starting Task Assignment flow
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:06 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/clients/getLoginUserRole<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>{Content-Type=application/json}</pre><br><b>REQUEST BODY:</b><pre>{"mobileno":2228800011}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:07 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 194 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "role": "client"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:07 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 398 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "request_id": "b5ccc137-2d5a-4e23-941a-0155f0f498d8"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:07 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 371 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "id": 112018,
+        "name": null,
+        "role_id": 13,
+        "email": null,
+        "mobile": "2228800011",
+        "shop_password": "160a251843817979609b509ad7a2000f:31a5c08cd7942102d048ef783e8d72a1",
+        "isRegister": 1,
+        "pincode": null,
+        "city": null,
+        "address": null,
+        "woloo_id": null,
+        "host_facility": null,
+        "host_location": null,
+        "host_city": null,
+        "lat": null,
+        "lng": null,
+        "facility_type": "3",
+        "rolesAccess": "{\"/woloos\":false,\"/woloos-View\":false,\"/woloos-Edit\":false,\"/woloos-AddNew\":false,\"/woloos-Import\":false,\"/woloos-Delete\":false,\"/woloos-QRCode\":false,\"/woloos/bulk-upload/track/:jobId\":false,\"/woloos/bulk-upload/history\":false,\"/users\":false,\"/users-Edit\":false,\"/users-View\":false,\"/users-AddNew\":false,\"/users-BulkDelete\":false,\"/users-Delete\":false,\"/corporates\":false,\"/corporates-AddNew\":false,\"/corporates-Edit\":false,\"/corporates-View\":false,\"/corporates-BulkDelete\":false,\"/corporates-Delete\":false,\"/subscription\":false,\"/subscription-Edit\":false,\"/subscription-View\":false,\"/subscription-AddNew\":false,\"/subscription-BulkDelete\":false,\"/subscription-Delete\":false,\"/voucher\":false,\"/voucher-Edit\":false,\"/voucher-View\":false,\"/voucher-AddNew\":false,\"/voucher-Uses\":false,\"/voucher-BulkDelete\":false,\"/voucher-Delete\":false,\"/voucher-Export\":false,\"/voucher-Upload\":false,\"/voucher-Download\":false,\"/setting\":false,\"/admin\":false,\"/general\":false,\"/site\":false,\"/review\":false,\"/franchise\":false,\"/franchise-Edit\":false,\"/franchise-View\":false,\"/franchise-AddNew\":false,\"/franchise-Delete\":false,\"/transaction\":false,\"/reports\":false,\"/reports/preview\":false,\"/userReport\":false,\"/subscriptionReport\":false,\"/referrerReport\":false,\"/referrerHistoryReport\":false,\"/voucherReport\":false,\"/loyaltyReport\":false,\"/userReport-Export\":false,\"/subscriptionReport-Export\":false,\"/referrerReport-Export\":false,\"/referrerHistoryReport-Export\":false,\"/voucherReport-Export\":false,\"/loyaltyReport-Export\":false,\"/wolooRating\":false,\"/userOffer\":false,\"/userOffer-AddNew\":false,\"/userOffer-Edit\":false,\"/userOffer-View\":false,\"/userOffer-Delete\":false,\"/activeBlogs\":false,\"/activeBlogs-AddNew\":false,\"/activeBlogs-Edit\":false,\"/activeBlogs-Delete\":false,\"/blogCategory\":false,\"/blogCategory-AddNew\":false,\"/blogCategory-Edit\":false,\"/blogCategory-Delete\":false,\"/blogSubCategory\":false,\"/blogSubCategory-Edit\":false,\"/blogSubCategory-View\":false,\"/blogSubCategory-AddNew\":false,\"/blogSubCategory-Delete\":false,\"/client\":true,\"/client-Edit\":true,\"/client-AddNew\":false,\"/client-Delete\":false,\"/client-Onboard\":false,\"/location\":true,\"/location-Edit\":true,\"/location-AddNew\":true,\"/location-Delete\":true,\"/block\":true,\"/block-Edit\":true,\"/block-AddNew\":true,\"/block-Delete\":true,\"/facility\":true,\"/facility-Edit\":true,\"/facility-AddNew\":true,\"/facility-Delete\":true,\"/facility-Import\":true,\"/cluster\":true,\"/cluster-AddNew\":true,\"/cluster-Edit\":true,\"/cluster-Delete\":true,\"/booth\":true,\"/shift\":true,\"/shift-Edit\":true,\"/shift-AddNew\":true,\"/shift-Delete\":true,\"/task_checklist\":true,\"/task_checklist-AddNew\":true,\"/task_checklist-Edit\":true,\"/task_checklist-Delete\":true,\"/task_template\":true,\"/task_template-AddNew\":true,\"/task_template-Edit\":true,\"/task_template-Delete\":true,\"/templateMap\":true,\"/templateMap-AddNew\":true,\"/templateMap-Edit\":true,\"/templateMap-Delete\":true,\"/templateMap-Import\":true,\"/janitor\":true,\"/janitor-AddNew\":true,\"/janitor-Edit\":true,\"/janitor-Delete\":true,\"/supervisor\":true,\"/supervisor-AddNew\":true,\"/supervisor-Edit\":true,\"/supervisor-Delete\":true,\"/iotDevice\":true,\"/iotDevice-AddNew\":false,\"/iotDevice-Edit\":false,\"/iotDevice-Delete\":false,\"/dashboard_task\":false,\"/subscriptionPlans\":false,\"/plan\":false,\"/plan-AddNew\":false,\"/plan-Delete\":false,\"/addon\":false,\"/addon-AddNew\":false,\"/addon-Delete\":false,\"/iotData\":true,\"/accessDenied\":true,\"/subscriptionSetting\":false,\"/route\":true,\"/dashboard\":true,\"/facilityManager\":true,\"/facilityManager-AddNew\":true,\"/rbac\":false,\"/rbac-roleAdd\":false,\"/rbac-roleEdit\":false,\"/rbac-roleDelete\":false,\"/orders\":false,\"/hostOffer\":false,\"/hostOffer-Edit\":false,\"/hostOffer-AddNew\":false,\"/hostOffer-View\":false,\"/hostOffer-delete\":false,\"/upgrade\":false,\"/landing\":true,\"/offlinePayment\":false,\"/offlinePayment-AddNew\":false,\"/offlinePayment-Edit\":false,\"/offlinePayment-Delete\":false,\"/task-monitoring-list\":true,\"/alerts-list\":true,\"/review-list\":false}",
+        "permissions": "{\"showOnChangeModule\":false,\"defaultPageMapping\":\"/location-AddNew\",\"isLoodiscovery\":false,\"selectedModule\":1}",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEyMDE4LCJyb2xlX2lkIjoxMywiaWF0IjoxNzgwNTY5MDY4LCJuYmYiOjE3ODA1NjkwNjgsImV4cCI6MTc4ODM0NTA2OCwiaXNzIjoiaHR0cHM6Ly93b2xvby52ZXJpZmlub3cuY29tL2FwaS92MS9sb2dpbiIsInN1YiI6IjExMjAxOCIsImp0aSI6IkFCQ0RFRkdISUpLIn0.DOVpPO2fbvF-WdunErNvJk15PGEn-6FZRR6gCvf-nUQ",
+        "user_id": 112018,
+        "medusa_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMUtUOTBZSlE2UlkyR1RSQUM4UktWVE0yWCIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFLVDkwWUpOVjZGM1pRNkM5NVFBN0E1SEEiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxS1Q5MFlKUTZSWTJHVFJBQzhSS1ZUTTJYIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3ODA1NjkwNjgsImV4cCI6MTc4MDU3MjY2OH0.1IFHsGc10cbNnu86szGUHVHymUK5xvZstSwTxyEf83Y",
+        "region_id": "reg_01JPH693TAM20TXZEJNBJ5QBV4",
+        "cart_id": "cart_01KT90YJYH3W8918NFSVH8EKH8",
+        "medusa_sync_status": "ok"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:08 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 201<br><br><b>RESPONSE TIME:</b> 188 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1013,
+        "client_type_id": 11,
+        "client_name": null,
+        "status": true,
+        "created_at": "2026-06-04T09:55:37.116Z",
+        "updated_at": "2026-06-04T09:55:40.356Z",
+        "client_user_id": 112018,
+        "plan_id": null,
+        "expiry_date": "2026-09-02T09:55:37.115Z",
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "email": null,
+        "mobile": "2228800011",
+        "org_name": null,
+        "woloo_points": 100,
+        "requires_task_image": true
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:08 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 160 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "client": {
+            "label": "2228800011",
+            "value": 1013
+        },
+        "checkpoints": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "isOnboardComplete": true,
+        "facility_ref": null
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:08 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 169 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "total": 1,
+        "facilities": [
+            {
+                "id": 1691,
+                "block_name": "BLD001",
+                "block_id": 1518,
+                "location_name": "Vellore",
+                "floor_number": 0,
+                "client_name": null,
+                "facility_name": "Hyna Home1",
+                "facility_type": "Home",
+                "description": "Facility containing 1 washroom",
+                "shift_ids": null,
+                "wah_score": "0.00",
+                "status": true,
+                "no_of_booths": 0,
+                "created_at": "2026-06-04T09:55:39.635Z",
+                "updated_at": "2026-06-04T09:55:39.635Z",
+                "cluster_id": 809,
+                "shifts": [
+                    {
+                        "end_time": "0:0:0",
+                        "shift_id": 984,
+                        "shift_name": "SFT001 (12:00:00 - 0:0:0)",
+                        "start_time": "12:00:00"
+                    }
+                ],
+                "subscription_status": "inactive",
+                "plan_id": null,
+                "plan_name": null,
+                "isFutureSubscription": false,
+                "isFreeTrial": true,
+                "total": "1"
+            }
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>4:01:08 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 196 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "data": [
+            {
+                "id": 1827,
+                "role_id": 1,
+                "name": "Dina",
+                "mobile": "2228800012",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 809,
+                "cluster_name": "CLUST001 (2228800011)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1901,
+                        "end_time": "2026-06-04T23:50:00",
+                        "start_time": "2026-06-04T23:00:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1902,
+                        "end_time": "2026-06-04T23:00:00",
+                        "start_time": "2026-06-04T22:10:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    }
+                ],
+                "total": 1,
+                "isClientIsSupervisor": false,
+                "isPresent": true
+            }
+        ],
+        "total": 1
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>4:01:08 pm</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.NumberFormatException: For input string: "2228800011"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:588)
+	at java.base/java.lang.Integer.parseInt(Integer.java:685)
+	at factory.ClientFullSetupRequestTaskFactory.create(ClientFullSetupRequestTaskFactory.java:57)
+	at utils.ApiUtils.clientFullSetupTask(ApiUtils.java:381)
+	at workflow.ClientTaskAssignmentFlow.executeTask(ClientTaskAssignmentFlow.java:98)
+	at clientApiFlowTest.TaskAssignmentFlowTest.clientTaskSetupTest(TaskAssignmentFlowTest.java:34)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view exception-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Exception</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">2</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log badge-danger'>3</span>
+</span>
+<p class="name">java.lang.NumberFormatException</p>
+<p class="duration text-sm">3 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>java.lang.NumberFormatException</h4>
+<span status="fail" class='badge log badge-danger'>3 failed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>16:01:03 pm</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>clientTaskSetupTest</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>16:01:05 pm</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>clientTaskSetupTest</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>16:01:06 pm</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>clientTaskSetupTest</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log badge-danger'>1</span>
+</span>
+<p class="name">java.lang.AssertionError</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>java.lang.AssertionError</h4>
+<span status="fail" class='badge log badge-danger'>1 failed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>16:01:01 pm</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>clientTaskSetupTest</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Jun 4, 2026 04:00:53 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Jun 4, 2026 04:01:08 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>2</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>4</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='33%'>
+<b>2</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='66%'><b>4</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='6%'><b>4</b> events passed</small></div>
+<div>
+<small data-tooltip='6%'><b>4</b> events failed,
+<b data-tooltip='%'>57</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"clientTaskSetupTest":4.692,"clientTaskSetupTest":2.65,"clientTaskSetupTest":2.111,"clientTaskSetupTest":1.886,"clientTaskSetupTest":1.913,"clientTaskSetupTest":1.837
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Framework</td>
+<td>REST Assured + TestNG</td>
+</tr>
+<tr>
+<td>OS</td>
+<td>Windows 11</td>
+</tr>
+<tr>
+<td>Java Version</td>
+<td>23.0.2</td>
+</tr>
+<tr>
+<td>Execution Time</td>
+<td>20260604_160053</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 2,
+failParent: 4,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 4,
+failEvents: 4,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 57
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

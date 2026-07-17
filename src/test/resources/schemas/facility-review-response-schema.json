@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "graphData",
+        "WAH_SCORE_URL"
+      ],
+
+      "properties": {
+
+        "WAH_SCORE_URL": {
+          "type": "string"
+        },
+
+        "graphData": {
+
+          "type": "array",
+
+          "items": {
+
+            "type": "object",
+
+            "required": [
+              "facility_name",
+              "rating",
+              "data",
+              "comments",
+              "avg_rating"
+            ],
+
+            "properties": {
+
+              "facility_name": {
+                "type": "string"
+              },
+
+              "rating": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              },
+
+              "data": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              },
+
+              "comments": {
+                "type": "array"
+              },
+
+              "avg_rating": {
+                "type": [
+                  "string",
+                  "number"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "Janitor_efficiency",
+        "Task_status_distribution",
+        "total_rewards_points",
+        "Task_monitoring",
+        "task_closure_pending",
+        "Attendance_monitoring",
+        "start_time",
+        "end_time",
+        "WAH_SCORE_URL"
+      ],
+
+      "properties": {
+
+        "Janitor_efficiency": {
+
+          "type": "object",
+
+          "required": [
+            "totaltask",
+            "category",
+            "unit",
+            "closedtask"
+          ],
+
+          "properties": {
+
+            "totaltask": {
+
+              "type": "array",
+
+              "items": {
+                "type": "string",
+                "pattern": "^[0-9]+$"
+              }
+            },
+
+            "category": {
+
+              "type": "array",
+
+              "items": {
+                "type": "string"
+              }
+            },
+
+            "unit": {
+              "type": "string"
+            },
+
+            "closedtask": {
+
+              "type": "array",
+
+              "items": {
+                "type": "string",
+                "pattern": "^[0-9]+$"
+              }
+            }
+          }
+        },
+
+        "Task_status_distribution": {
+
+          "type": "object",
+
+          "required": [
+            "facility",
+            "pending_count",
+            "accepted_count",
+            "ongoing_count",
+            "completed_count",
+            "closure_count",
+            "rejected_count",
+            "completed_percentage",
+            "pending_percentage",
+            "accepted_percentage",
+            "ongoing_percentage",
+            "closure_percentage",
+            "rejected_percentage"
+          ],
+
+          "properties": {
+
+            "facility": {
+              "type": "string"
+            },
+
+            "pending_count": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            },
+
+            "accepted_count": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            },
+
+            "ongoing_count": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            },
+
+            "completed_count": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            },
+
+            "closure_count": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            },
+
+            "rejected_count": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            },
+
+            "completed_percentage": {
+              "type": "string",
+              "pattern": "^[0-9]+%$"
+            },
+
+            "pending_percentage": {
+              "type": "string",
+              "pattern": "^[0-9]+%$"
+            },
+
+            "accepted_percentage": {
+              "type": "string",
+              "pattern": "^[0-9]+%$"
+            },
+
+            "ongoing_percentage": {
+              "type": "string",
+              "pattern": "^[0-9]+%$"
+            },
+
+            "closure_percentage": {
+              "type": "string",
+              "pattern": "^[0-9]+%$"
+            },
+
+            "rejected_percentage": {
+              "type": "string",
+              "pattern": "^[0-9]+%$"
+            }
+          }
+        },
+
+        "total_rewards_points": {
+
+          "type": "object",
+
+          "required": [
+            "key",
+            "value"
+          ],
+
+          "properties": {
+
+            "key": {
+              "type": "string"
+            },
+
+            "value": {
+              "type": "integer"
+            }
+          }
+        },
+
+        "Task_monitoring": {
+
+          "type": "array",
+
+          "items": {
+
+            "type": "object",
+
+            "required": [
+              "allocation_id",
+              "template_id",
+              "start_time",
+              "janitor_name",
+              "status",
+              "task_names",
+              "task_template_name"
+            ],
+
+            "properties": {
+
+              "allocation_id": {
+                "type": "integer"
+              },
+
+              "template_id": {
+                "type": "integer"
+              },
+
+              "start_time": {
+                "type": "string",
+                "format": "date-time"
+              },
+
+              "janitor_name": {
+                "type": "string"
+              },
+
+              "status": {
+                "type": "string"
+              },
+
+              "task_names": {
+
+                "type": "array",
+
+                "items": {
+                  "type": "string"
+                }
+              },
+
+              "task_template_name": {
+                "type": "string"
+              }
+            }
+          }
+        },
+
+        "task_closure_pending": {
+          "type": "integer"
+        },
+
+        "Attendance_monitoring": {
+
+          "type": "object",
+
+          "required": [
+            "attendance_percentage"
+          ],
+
+          "properties": {
+
+            "attendance_percentage": {
+              "type": "string",
+              "pattern": "^[0-9]+(\\.[0-9]+)?$"
+            }
+          }
+        },
+
+        "start_time": {
+          "type": "string"
+        },
+
+        "end_time": {
+          "type": "string"
+        },
+
+        "WAH_SCORE_URL": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    }
+  }
+}

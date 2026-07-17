@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "client_id",
+        "facility_id",
+        "location_id",
+        "cluster_id",
+        "janitor_ids",
+        "janitor_ref_map",
+        "shift_id",
+        "task_template_ids",
+        "auto_task_mapping_rows"
+      ],
+
+      "properties": {
+
+        "client_id": {
+          "type": "integer"
+        },
+
+        "facility_id": {
+          "type": "integer"
+        },
+
+        "location_id": {
+          "type": "integer"
+        },
+
+        "cluster_id": {
+          "type": "integer"
+        },
+
+        "supervisor_id": {
+          "type": ["integer", "null"]
+        },
+
+        "janitor_ids": {
+          "type": "array",
+
+          "items": {
+            "type": "integer"
+          }
+        },
+
+        "janitor_ref_map": {
+          "type": "object"
+        },
+
+        "shift_id": {
+          "type": "integer"
+        },
+
+        "task_template_ids": {
+
+          "type": "array",
+
+          "items": {
+            "type": "string"
+          }
+        },
+
+        "auto_task_mapping_rows": {
+          "type": "integer"
+        }
+      }
+    }
+  }
+}

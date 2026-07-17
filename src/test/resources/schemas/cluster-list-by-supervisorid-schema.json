@@ -1,0 +1,90 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "array",
+
+      "items": {
+
+        "type": "object",
+
+        "required": [
+          "cluster_id",
+          "cluster_name",
+          "pending_tasks",
+          "completed_tasks",
+          "ongoing_tasks",
+          "accepted_tasks",
+          "reopen_tasks",
+          "requestforclosuer_tasks",
+          "rejects_tasks",
+          "total_tasks"
+        ],
+
+        "properties": {
+
+          "cluster_id": {
+            "type": "integer"
+          },
+
+          "cluster_name": {
+            "type": "string"
+          },
+
+          "pincode": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+
+          "pending_tasks": {
+            "type": "string"
+          },
+
+          "completed_tasks": {
+            "type": "string"
+          },
+
+          "ongoing_tasks": {
+            "type": "string"
+          },
+
+          "accepted_tasks": {
+            "type": "string"
+          },
+
+          "reopen_tasks": {
+            "type": "string"
+          },
+
+          "requestforclosuer_tasks": {
+            "type": "string"
+          },
+
+          "rejects_tasks": {
+            "type": "string"
+          },
+
+          "total_tasks": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

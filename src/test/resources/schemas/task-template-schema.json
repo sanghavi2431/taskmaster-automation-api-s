@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "template_id",
+        "tasks"
+      ],
+
+      "properties": {
+
+        "template_id": {
+          "type": "string"
+        },
+
+        "tasks": {
+
+          "type": "array",
+
+          "items": {
+
+            "type": "object",
+
+            "required": [
+              "task_id",
+              "task_name",
+              "translated_task_names"
+            ],
+
+            "properties": {
+
+              "task_id": {
+                "type": "string"
+              },
+
+              "task_name": {
+                "type": "string"
+              },
+
+              "translated_task_names": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

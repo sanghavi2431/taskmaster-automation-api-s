@@ -1,0 +1,252 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "additionalProperties": false,
+
+  "required": [
+    "success",
+    "results"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "id",
+        "code",
+        "mobile",
+        "email",
+        "name",
+        "title",
+        "image",
+        "opening_hours",
+        "address",
+        "city",
+        "lat",
+        "lng",
+        "user_id",
+        "description",
+        "is_new",
+        "created_at",
+        "updated_at",
+        "pincode",
+        "rating",
+        "base_url",
+        "status",
+        "restaurant",
+        "hostDashboardData",
+        "HostDashboardTotalCoins",
+        "clientCoins"
+      ],
+
+      "properties": {
+
+        "id": {
+          "type": "integer"
+        },
+
+        "code": {
+          "type": "string"
+        },
+
+        "mobile": {
+          "type": "string"
+        },
+
+        "email": {
+          "type": "string"
+        },
+
+        "name": {
+          "type": "string"
+        },
+
+        "title": {
+          "type": "string"
+        },
+
+        "image": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+
+        "opening_hours": {
+          "type": "string"
+        },
+
+        "address": {
+          "type": "string"
+        },
+
+        "city": {
+          "type": "string"
+        },
+
+        "lat": {
+          "type": "string"
+        },
+
+        "lng": {
+          "type": "string"
+        },
+
+        "user_id": {
+          "type": "integer"
+        },
+
+        "description": {
+          "type": "string"
+        },
+
+        "is_new": {
+          "type": "integer"
+        },
+
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+
+        "deleted_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+
+        "pincode": {
+          "type": "integer"
+        },
+
+        "recommended_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+
+        "recommended_mobile": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+
+        "rating": {
+          "type": "integer"
+        },
+
+        "base_url": {
+          "type": "string"
+        },
+
+        "status": {
+          "type": "object"
+        },
+
+        "restaurant": {
+          "type": "object"
+        },
+
+        "is_safe_space": {
+          "type": "object"
+        },
+
+        "is_covid_free": {
+          "type": "object"
+        },
+
+        "is_clean_and_hygiene": {
+          "type": "object"
+        },
+
+        "is_sanitary_pads_available": {
+          "type": "object"
+        },
+
+        "is_makeup_room_available": {
+          "type": "object"
+        },
+
+        "is_coffee_available": {
+          "type": "object"
+        },
+
+        "is_sanitizer_available": {
+          "type": "object"
+        },
+
+        "is_feeding_room": {
+          "type": "object"
+        },
+
+        "is_wheelchair_accessible": {
+          "type": "object"
+        },
+
+        "is_washroom": {
+          "type": "object"
+        },
+
+        "is_premium": {
+          "type": "object"
+        },
+
+        "is_franchise": {
+          "type": "object"
+        },
+
+        "segregated": {
+          "type": "object"
+        },
+
+        "host_owner": {
+          "type": "string"
+        },
+
+        "hostDashboardData": {
+          "type": "object"
+        },
+
+        "HostDashboardTotalCoins": {
+          "type": "integer"
+        },
+
+        "plan_id": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+
+        "expiry_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+
+        "clientCoins": {
+          "type": "integer"
+        }
+      }
+    }
+  }
+}

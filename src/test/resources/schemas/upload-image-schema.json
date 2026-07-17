@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "results": {
+      "type": "string"
+    },
+
+    "success": {
+      "type": "boolean"
+    }
+  }
+}

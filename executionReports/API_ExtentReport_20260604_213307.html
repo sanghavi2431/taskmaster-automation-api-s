@@ -1,0 +1,976 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>API Automation Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report dark">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">REST Assured Execution Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Jun 4, 2026 09:33:07 pm</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('exception-view')">
+<a id="nav-exception" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bug"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="fail" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Tc01_hostClientDashboardValidationTest</p>
+            <p class="text-sm">
+              <span>9:33:08 pm</span> / <span>00:00:06:498</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">Tc01_hostClientDashboardValidationTest</h5>
+<span class='badge badge-success'>06.04.2026 9:33:08 pm</span>
+<span class='badge badge-danger'>06.04.2026 9:33:15 pm</span>
+<span class='badge badge-default'>00:00:06:498</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:08 pm</td>
+        <td>
+          Starting Host Dashboard Validation Flow
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:08 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/clients/getLoginUserRole<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>{Content-Type=application/json}</pre><br><b>REQUEST BODY:</b><pre>{"mobileno":2228800071}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:10 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 786 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "role": "client"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:11 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 466 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "request_id": "3cb1abdf-ebb9-4ca9-a566-9f2c8af8f201"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:12 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 620 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "id": 112027,
+        "name": "Vala Hotel",
+        "role_id": 16,
+        "email": "",
+        "mobile": "2228800071",
+        "shop_password": "d357f594f921a5053d818bc17654ec33:fd04ae416c203c28fd900d8030e5000a",
+        "isRegister": 1,
+        "pincode": null,
+        "city": null,
+        "address": null,
+        "woloo_id": 446070,
+        "host_facility": "Vala Hotel",
+        "host_location": "Vellore",
+        "host_city": "Chennai",
+        "lat": "13.06666910",
+        "lng": "80.19222280",
+        "facility_type": "Restaurant",
+        "rolesAccess": "{\"/woloos\":false,\"/woloos-View\":false,\"/woloos-Edit\":false,\"/woloos-AddNew\":false,\"/woloos-Import\":false,\"/woloos-Delete\":false,\"/woloos-QRCode\":false,\"/woloos/bulk-upload/track/:jobId\":false,\"/woloos/bulk-upload/history\":false,\"/users\":false,\"/users-Edit\":false,\"/users-View\":false,\"/users-AddNew\":false,\"/users-BulkDelete\":false,\"/users-Delete\":false,\"/corporates\":true,\"/corporates-AddNew\":true,\"/corporates-Edit\":true,\"/corporates-View\":true,\"/corporates-BulkDelete\":true,\"/corporates-Delete\":true,\"/subscription\":true,\"/subscription-Edit\":true,\"/subscription-View\":true,\"/subscription-AddNew\":true,\"/subscription-BulkDelete\":true,\"/subscription-Delete\":true,\"/voucher\":true,\"/voucher-Edit\":true,\"/voucher-View\":true,\"/voucher-AddNew\":true,\"/voucher-Uses\":true,\"/voucher-BulkDelete\":true,\"/voucher-Delete\":true,\"/voucher-Export\":true,\"/voucher-Upload\":true,\"/voucher-Download\":true,\"/setting\":true,\"/admin\":true,\"/general\":true,\"/site\":true,\"/review\":true,\"/franchise\":true,\"/franchise-Edit\":true,\"/franchise-View\":true,\"/franchise-AddNew\":true,\"/franchise-Delete\":true,\"/transaction\":true,\"/reports\":true,\"/reports/preview\":false,\"/userReport\":true,\"/subscriptionReport\":true,\"/referrerReport\":true,\"/referrerHistoryReport\":true,\"/voucherReport\":true,\"/loyaltyReport\":true,\"/userReport-Export\":true,\"/subscriptionReport-Export\":true,\"/referrerReport-Export\":true,\"/referrerHistoryReport-Export\":true,\"/voucherReport-Export\":true,\"/loyaltyReport-Export\":true,\"/wolooRating\":true,\"/userOffer\":true,\"/userOffer-AddNew\":true,\"/userOffer-Edit\":true,\"/userOffer-View\":true,\"/userOffer-Delete\":true,\"/activeBlogs\":true,\"/activeBlogs-AddNew\":true,\"/activeBlogs-Edit\":true,\"/activeBlogs-Delete\":true,\"/blogCategory\":true,\"/blogCategory-AddNew\":true,\"/blogCategory-Edit\":true,\"/blogCategory-Delete\":true,\"/blogSubCategory\":true,\"/blogSubCategory-Edit\":true,\"/blogSubCategory-View\":true,\"/blogSubCategory-AddNew\":true,\"/blogSubCategory-Delete\":true,\"/client\":true,\"/client-Edit\":true,\"/client-AddNew\":true,\"/client-Delete\":true,\"/client-Onboard\":true,\"/location\":true,\"/location-Edit\":true,\"/location-AddNew\":true,\"/location-Delete\":true,\"/block\":true,\"/block-Edit\":true,\"/block-AddNew\":true,\"/block-Delete\":true,\"/facility\":true,\"/facility-Edit\":true,\"/facility-AddNew\":true,\"/facility-Delete\":true,\"/facility-Import\":true,\"/cluster\":true,\"/cluster-AddNew\":true,\"/cluster-Edit\":true,\"/cluster-Delete\":true,\"/booth\":true,\"/shift\":true,\"/shift-Edit\":true,\"/shift-AddNew\":true,\"/shift-Delete\":true,\"/task_checklist\":true,\"/task_checklist-AddNew\":true,\"/task_checklist-Edit\":true,\"/task_checklist-Delete\":true,\"/task_template\":true,\"/task_template-AddNew\":true,\"/task_template-Edit\":true,\"/task_template-Delete\":true,\"/templateMap\":true,\"/templateMap-AddNew\":true,\"/templateMap-Edit\":true,\"/templateMap-Delete\":true,\"/templateMap-Import\":true,\"/janitor\":true,\"/janitor-AddNew\":true,\"/janitor-Edit\":true,\"/janitor-Delete\":true,\"/supervisor\":true,\"/supervisor-AddNew\":true,\"/supervisor-Edit\":true,\"/supervisor-Delete\":true,\"/iotDevice\":true,\"/iotDevice-AddNew\":true,\"/iotDevice-Edit\":true,\"/iotDevice-Delete\":true,\"/dashboard_task\":true,\"/subscriptionPlans\":false,\"/plan\":false,\"/plan-AddNew\":false,\"/plan-Delete\":false,\"/addon\":false,\"/addon-AddNew\":false,\"/addon-Delete\":false,\"/iotData\":true,\"/accessDenied\":true,\"/subscriptionSetting\":false,\"/route\":true,\"/dashboard\":true,\"/facilityManager\":true,\"/facilityManager-AddNew\":true,\"/rbac\":false,\"/rbac-roleAdd\":false,\"/rbac-roleEdit\":false,\"/rbac-roleDelete\":false,\"/orders\":false,\"/hostOffer\":false,\"/hostOffer-Edit\":false,\"/hostOffer-AddNew\":false,\"/hostOffer-View\":false,\"/hostOffer-delete\":false,\"/upgrade\":true,\"/landing\":true,\"/offlinePayment\":false,\"/offlinePayment-AddNew\":false,\"/offlinePayment-Edit\":false,\"/offlinePayment-Delete\":false,\"/task-monitoring-list\":true,\"/alerts-list\":true,\"/review-list\":false}",
+        "permissions": "{\"showOnChangeModule\":false,\"defaultPageMapping\":\"/iotData\",\"isLoodiscovery\":false}",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTEyMDI3LCJyb2xlX2lkIjoxNiwiaWF0IjoxNzgwNTg4OTkyLCJuYmYiOjE3ODA1ODg5OTIsImV4cCI6MTc4ODM2NDk5MiwiaXNzIjoiaHR0cHM6Ly93b2xvby52ZXJpZmlub3cuY29tL2FwaS92MS9sb2dpbiIsInN1YiI6IjExMjAyNyIsImp0aSI6IkFCQ0RFRkdISUpLIn0.Mt19bkY6zhXJm3_MtuoqX4YS394PQPvTtKSYJHXbTew",
+        "user_id": 112027,
+        "medusa_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3Rvcl9pZCI6ImN1c18wMUtUOUtEWEtHQTJFODVWWTg2QUZOSDlRMiIsImFjdG9yX3R5cGUiOiJjdXN0b21lciIsImF1dGhfaWRlbnRpdHlfaWQiOiJhdXRoaWRfMDFLVDlLRFhKQ1k4MUI0MUtLVjA1VzhIQlkiLCJhdXRoX3Byb3ZpZGVyIjoiZW1haWxwYXNzIiwiYXBwX21ldGFkYXRhIjp7ImN1c3RvbWVyX2lkIjoiY3VzXzAxS1Q5S0RYS0dBMkU4NVZZODZBRk5IOVEyIn0sInVzZXJfbWV0YWRhdGEiOnt9LCJpYXQiOjE3ODA1ODg5OTIsImV4cCI6MTc4MDU5MjU5Mn0.2dwGqH3wXkKE4OTeCgT3Psz___P5-w6iLFv_3vE-VbU",
+        "region_id": "reg_01JPH693TAM20TXZEJNBJ5QBV4",
+        "cart_id": "cart_01KT9KDXTMS9TJCPHTK8EACRKE",
+        "medusa_sync_status": "ok"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:12 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 201<br><br><b>RESPONSE TIME:</b> 199 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1019,
+        "client_type_id": 10,
+        "client_name": null,
+        "status": true,
+        "created_at": "2026-06-04T15:18:34.007Z",
+        "updated_at": "2026-06-04T15:18:34.007Z",
+        "client_user_id": 112027,
+        "plan_id": null,
+        "expiry_date": "2026-09-02T15:18:34.006Z",
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "email": null,
+        "mobile": "2228800071",
+        "org_name": null,
+        "woloo_points": 100,
+        "requires_task_image": true
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:12 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 217 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "client": {
+            "label": "2228800071",
+            "value": 1019
+        },
+        "checkpoints": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "isOnboardComplete": false,
+        "facility_ref": null
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:13 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 371 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "id": 1019,
+        "code": "WHCHE65952",
+        "mobile": "2228800071",
+        "email": "",
+        "name": "Vala Hotel",
+        "title": "Vala Hotel",
+        "image": [
+            "Images/WolooHost/1780586263475_AmulICCassatta.jpeg",
+            "Images/WolooHost/1780586263685_AmulICCassatta.jpeg"
+        ],
+        "opening_hours": "[\"10:00:00 - 22:00:00\"]",
+        "address": "Vellore",
+        "city": "Chennai",
+        "lat": "13.06666910",
+        "lng": "80.19222280",
+        "user_id": 112027,
+        "description": "Good prodcut",
+        "is_new": 1,
+        "created_at": "2026-06-04T15:20:29.000Z",
+        "updated_at": "2026-06-04T15:20:29.000Z",
+        "deleted_at": null,
+        "pincode": 560023,
+        "recommended_by": null,
+        "recommended_mobile": null,
+        "rating": 5,
+        "base_url": "https://staging-api.woloo.in/",
+        "status": {
+            "label": "ACTIVE",
+            "value": 1
+        },
+        "restaurant": {
+            "label": "Restaurant",
+            "value": 1
+        },
+        "is_safe_space": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_covid_free": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_clean_and_hygiene": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_sanitary_pads_available": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_makeup_room_available": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_coffee_available": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_sanitizer_available": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_feeding_room": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_wheelchair_accessible": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_washroom": {
+            "label": "Western",
+            "value": 1
+        },
+        "is_premium": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_franchise": {
+            "label": "YES",
+            "value": 1
+        },
+        "segregated": {
+            "label": "YES",
+            "value": 1
+        },
+        "host_owner": "Good prodcut",
+        "hostDashboardData": {
+            "wah_score": "700-719",
+            "wah_score_image": "https://woloo-prod.s3.ap-south-1.amazonaws.com/Cibil_Images/good.png",
+            "wah_score_colour": "#FFCF00",
+            "walk_ins_last_1Hr": {
+                "currentCount": 0,
+                "previousCount": 0,
+                "percentageChange": 0
+            },
+            "walk_ins_last_3Hr": {
+                "currentCount": 0,
+                "previousCount": 0,
+                "percentageChange": 0
+            },
+            "walk_ins_last_6Hr": {
+                "currentCount": 0,
+                "previousCount": 0,
+                "percentageChange": 0
+            }
+        },
+        "HostDashboardTotalCoins": 5000,
+        "plan_id": null,
+        "expiry_date": "2026-09-02T15:18:34.006Z",
+        "clientCoins": 5000
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:13 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 256 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "MESSAGE": "WOLOO  UPDATED SUCCESSFULLY"
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:13 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 244 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "success": true,
+    "results": {
+        "id": 1019,
+        "code": "WHCHE65952",
+        "mobile": "2228800071",
+        "email": "",
+        "name": "Vala Hotel",
+        "title": "Vala Hotel",
+        "image": [
+            "Images/WolooHost/1780586263475_AmulICCassatta.jpeg",
+            "Images/WolooHost/1780586263685_AmulICCassatta.jpeg"
+        ],
+        "opening_hours": "[\"10:00:00 - 22:00:00\"]",
+        "address": "Vellore, Tamil nadu",
+        "city": "Chennai",
+        "lat": "13.06666910",
+        "lng": "80.19222280",
+        "user_id": 112027,
+        "description": "Good prodcut",
+        "is_new": 1,
+        "created_at": "2026-06-04T16:03:13.000Z",
+        "updated_at": "2026-06-04T16:03:13.000Z",
+        "deleted_at": null,
+        "pincode": 560023,
+        "recommended_by": null,
+        "recommended_mobile": null,
+        "rating": 5,
+        "base_url": "https://staging-api.woloo.in/",
+        "status": {
+            "label": "ACTIVE",
+            "value": 1
+        },
+        "restaurant": {
+            "label": "Restaurant",
+            "value": 1
+        },
+        "is_safe_space": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_covid_free": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_clean_and_hygiene": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_sanitary_pads_available": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_makeup_room_available": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_coffee_available": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_sanitizer_available": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_feeding_room": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_wheelchair_accessible": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_washroom": {
+            "label": "Western",
+            "value": 1
+        },
+        "is_premium": {
+            "label": "YES",
+            "value": 1
+        },
+        "is_franchise": {
+            "label": "YES",
+            "value": 1
+        },
+        "segregated": {
+            "label": "YES",
+            "value": 1
+        },
+        "host_owner": "Good prodcut",
+        "hostDashboardData": {
+            "wah_score": "700-719",
+            "wah_score_image": "https://woloo-prod.s3.ap-south-1.amazonaws.com/Cibil_Images/good.png",
+            "wah_score_colour": "#FFCF00",
+            "walk_ins_last_1Hr": {
+                "currentCount": 0,
+                "previousCount": 0,
+                "percentageChange": 0
+            },
+            "walk_ins_last_3Hr": {
+                "currentCount": 0,
+                "previousCount": 0,
+                "percentageChange": 0
+            },
+            "walk_ins_last_6Hr": {
+                "currentCount": 0,
+                "previousCount": 0,
+                "percentageChange": 0
+            }
+        },
+        "HostDashboardTotalCoins": 5000,
+        "plan_id": null,
+        "expiry_date": "2026-09-02T15:18:34.006Z",
+        "clientCoins": 5000
+    }
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>9:33:13 pm</td>
+        <td>
+          Host Dashboard Validation Flow Completed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:13 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 201<br><br><b>RESPONSE TIME:</b> 204 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "client_id": 1019,
+        "expiry_date": "2026-09-02T15:18:34.006Z",
+        "plan_id": null,
+        "facilities": [
+            
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:14 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 193 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "total": 0,
+        "facilities": [
+            
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:14 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 179 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "type_name": "Home",
+            "image_url": "https://woloo-stagging.s3.ap-south-1.amazonaws.com/Images/category/House.png",
+            "source": "master"
+        },
+        {
+            "type_name": "Restaurant",
+            "image_url": "https://woloo-stagging.s3.ap-south-1.amazonaws.com/Images/category/Restaurant.png",
+            "source": "master"
+        },
+        {
+            "type_name": "Office",
+            "image_url": "https://woloo-stagging.s3.ap-south-1.amazonaws.com/Images/category/Apartment.png",
+            "source": "master"
+        },
+        {
+            "type_name": "Others",
+            "image_url": "https://woloo-stagging.s3.ap-south-1.amazonaws.com/Images/category/Menu.png",
+            "source": "master"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:14 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 169 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "id": 95,
+            "image_url": "",
+            "task_name": "Deep Cleaning",
+            "status": true,
+            "category": "Restaurant",
+            "required_time": 180
+        },
+        {
+            "id": 93,
+            "image_url": "",
+            "task_name": "Dish Washing",
+            "status": true,
+            "category": "Restaurant",
+            "required_time": 20
+        },
+        {
+            "id": 96,
+            "image_url": "",
+            "task_name": "Dusting",
+            "status": true,
+            "category": "Restaurant",
+            "required_time": 25
+        },
+        {
+            "id": 91,
+            "image_url": "",
+            "task_name": "Kitchen Cleaning",
+            "status": true,
+            "category": "Restaurant",
+            "required_time": 40
+        },
+        {
+            "id": 97,
+            "image_url": "",
+            "task_name": "Mopping",
+            "status": true,
+            "category": "Restaurant",
+            "required_time": 30
+        },
+        {
+            "id": 94,
+            "image_url": "",
+            "task_name": "Pantry Cleaning",
+            "status": true,
+            "category": "Restaurant",
+            "required_time": 40
+        },
+        {
+            "id": 98,
+            "image_url": "",
+            "task_name": "Sweeping",
+            "status": true,
+            "category": "Restaurant",
+            "required_time": 20
+        },
+        {
+            "id": 92,
+            "image_url": "",
+            "task_name": "Table Cleaning",
+            "status": true,
+            "category": "Restaurant",
+            "required_time": 20
+        },
+        {
+            "id": 99,
+            "image_url": "",
+            "task_name": "Toilet Cleaning",
+            "status": true,
+            "category": "Restaurant",
+            "required_time": 15
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:14 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 187 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "available": true,
+        "message": "Mobile number is available."
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:14 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 186 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "language_code": "mr",
+            "language_name_en": "Marathi",
+            "language_name_native": "मराठी"
+        },
+        {
+            "language_code": "en",
+            "language_name_en": "English",
+            "language_name_native": "English"
+        },
+        {
+            "language_code": "hi",
+            "language_name_en": "Hindi",
+            "language_name_native": "हिन्दी"
+        },
+        {
+            "language_code": "te",
+            "language_name_en": "Telugu",
+            "language_name_native": "తెలుగు"
+        },
+        {
+            "language_code": "kn",
+            "language_name_en": "Kannada",
+            "language_name_native": "ಕನ್ನಡ"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>9:33:15 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 400<br><br><b>RESPONSE TIME:</b> 204 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "message": "Mobile number is already registered.",
+    "success": false,
+    "result": [
+        
+    ]
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>9:33:15 pm</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.AssertionError: Check mobile API failed expected [200] but found [400]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1419)
+	at org.testng.Assert.assertEquals(Assert.java:1383)
+	at utils.ApiUtils.checkMobileApi(ApiUtils.java:288)
+	at workflow.HostDashboardDataValidationFlow.validateJanitorMobiles(HostDashboardDataValidationFlow.java:189)
+	at workflow.HostDashboardDataValidationFlow.validateMasterApis(HostDashboardDataValidationFlow.java:178)
+	at workflow.HostDashboardDataValidationFlow.execute(HostDashboardDataValidationFlow.java:48)
+	at clientApiFlowTest.HostDashboardValidationFlowTest.Tc01_hostClientDashboardValidationTest(HostDashboardValidationFlowTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view exception-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Exception</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">1</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log badge-danger'>1</span>
+</span>
+<p class="name">java.lang.AssertionError</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>java.lang.AssertionError</h4>
+<span status="fail" class='badge log badge-danger'>1 failed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>21:33:08 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>Tc01_hostClientDashboardValidationTest</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Jun 4, 2026 09:33:07 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Jun 4, 2026 09:33:15 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>0</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>1</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='0%'>
+<b>0</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='100%'><b>1</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='5%'><b>1</b> events passed</small></div>
+<div>
+<small data-tooltip='5%'><b>1</b> events failed,
+<b data-tooltip='%'>17</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"Tc01_hostClientDashboardValidationTest":6.498
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Framework</td>
+<td>REST Assured + TestNG</td>
+</tr>
+<tr>
+<td>OS</td>
+<td>Windows 11</td>
+</tr>
+<tr>
+<td>Java Version</td>
+<td>23.0.2</td>
+</tr>
+<tr>
+<td>Execution Time</td>
+<td>20260604_213307</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 0,
+failParent: 1,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 1,
+failEvents: 1,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 17
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

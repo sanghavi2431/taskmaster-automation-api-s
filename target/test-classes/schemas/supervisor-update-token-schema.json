@@ -1,0 +1,162 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "array",
+
+      "items": {
+
+        "type": "object",
+
+        "required": [
+          "id",
+          "name",
+          "gender",
+          "mobile",
+          "status",
+          "role_id",
+          "fcm_token",
+          "client_id",
+          "password",
+          "language_codes"
+        ],
+
+        "properties": {
+
+          "id": {
+            "type": "integer"
+          },
+
+          "name": {
+            "type": "string"
+          },
+
+          "start_time": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+
+          "end_time": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+
+          "gender": {
+            "type": "string"
+          },
+
+          "mobile": {
+            "type": "string"
+          },
+
+          "status": {
+            "type": "boolean"
+          },
+
+          "role_id": {
+            "type": "integer"
+          },
+
+          "address": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+
+          "city": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+
+          "documents": {
+            "type": [
+              "object",
+              "array",
+              "null"
+            ]
+          },
+
+          "email": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+
+          "client": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+
+          "fcm_token": {
+            "type": "string"
+          },
+
+          "client_id": {
+            "type": "integer"
+          },
+
+          "password": {
+            "type": "string"
+          },
+
+          "rolesaccess": {
+            "type": [
+              "object",
+              "array",
+              "null"
+            ]
+          },
+
+          "permissions": {
+            "type": [
+              "object",
+              "array",
+              "null"
+            ]
+          },
+
+          "profile_image": {
+            "type": [
+              "string",
+              "object",
+              "null"
+            ]
+          },
+
+          "language_codes": {
+
+            "type": "array",
+
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

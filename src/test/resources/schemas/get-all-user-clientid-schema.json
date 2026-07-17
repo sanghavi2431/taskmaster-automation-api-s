@@ -1,0 +1,201 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "data",
+        "total"
+      ],
+
+      "properties": {
+
+        "total": {
+          "type": "integer"
+        },
+
+        "data": {
+
+          "type": "array",
+
+          "items": {
+
+            "type": "object",
+
+            "required": [
+              "id",
+              "name",
+              "mobile",
+              "gender",
+              "status",
+              "cluster_id",
+              "cluster_name",
+              "base_url",
+              "task_times",
+              "total",
+              "isClientIsSupervisor",
+              "isPresent"
+            ],
+
+            "properties": {
+
+              "id": {
+                "type": "integer"
+              },
+
+              "name": {
+                "type": "string"
+              },
+
+              "mobile": {
+                "type": "string"
+              },
+
+              "city": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+
+              "gender": {
+                "type": "string"
+              },
+
+              "address": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+
+              "profile_image": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+
+              "status": {
+                "type": "boolean"
+              },
+
+              "cluster_id": {
+                "type": "integer"
+              },
+
+              "cluster_name": {
+                "type": "string"
+              },
+
+              "pincode": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+
+              "email": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+
+              "base_url": {
+                "type": "string"
+              },
+
+              "total": {
+                "type": "integer"
+              },
+
+              "isClientIsSupervisor": {
+                "type": "boolean"
+              },
+              
+              "isPresent": {
+                "type": "boolean"
+              },
+
+              "task_times": {
+
+                "type": "array",
+
+                "items": {
+
+                  "type": "object",
+
+                  "required": [
+                    "days",
+                    "task_id",
+                    "end_time",
+                    "start_time",
+                    "task_names",
+                    "facility_name",
+                    "facility_type"
+                  ],
+
+                  "properties": {
+
+                    "days": {
+
+                      "type": "array",
+
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+
+                    "task_id": {
+                      "type": "integer"
+                    },
+
+                    "end_time": {
+                      "type": "string"
+                    },
+
+                    "start_time": {
+                      "type": "string"
+                    },
+
+                    "task_names": {
+
+                      "type": "array",
+
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+
+                    "facility_name": {
+                      "type": "string"
+                    },
+
+                    "facility_type": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

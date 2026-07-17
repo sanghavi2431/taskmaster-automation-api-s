@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "array",
+
+      "items": {
+
+        "type": "object",
+
+        "required": [
+          "client_id",
+          "facility_id",
+          "janitor_id",
+          "janitor_name"
+        ],
+
+        "properties": {
+
+          "client_id": {
+            "type": "integer"
+          },
+
+          "facility_id": {
+            "type": "integer"
+          },
+
+          "janitor_id": {
+            "type": "integer"
+          },
+
+          "janitor_name": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

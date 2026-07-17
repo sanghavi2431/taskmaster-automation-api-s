@@ -1,0 +1,144 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "data",
+        "total"
+      ],
+
+      "properties": {
+
+        "total": {
+          "type": "integer"
+        },
+
+        "data": {
+
+          "type": "array",
+
+          "items": {
+
+            "type": "object",
+
+            "required": [
+              "id",
+              "name",
+              "mobile",
+              "status",
+              "task_times",
+              "total",
+              "isClientIsSupervisor"
+            ],
+
+            "properties": {
+
+              "id": {
+                "type": "integer"
+              },
+
+              "name": {
+                "type": "string"
+              },
+
+              "mobile": {
+                "type": "string"
+              },
+
+              "city": {
+                "type": "string"
+              },
+
+              "address": {
+                "type": "string"
+              },
+
+              "status": {
+                "type": "boolean"
+              },
+
+              "email": {
+                "type": ["string", "null"]
+              },
+
+              "total": {
+                "type": "integer"
+              },
+
+              "isClientIsSupervisor": {
+                "type": "boolean"
+              },
+
+              "task_times": {
+
+                "type": "array",
+
+                "items": {
+
+                  "type": "object",
+
+                  "required": [
+                    "days",
+                    "task_id",
+                    "end_time",
+                    "start_time",
+                    "task_names",
+                    "facility_name",
+                    "facility_type"
+                  ],
+
+                  "properties": {
+
+                    "days": {
+                      "type": "array"
+                    },
+
+                    "task_id": {
+                      "type": "integer"
+                    },
+
+                    "end_time": {
+                      "type": "string"
+                    },
+
+                    "start_time": {
+                      "type": "string"
+                    },
+
+                    "task_names": {
+                      "type": "array"
+                    },
+
+                    "facility_name": {
+                      "type": "string"
+                    },
+
+                    "facility_type": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

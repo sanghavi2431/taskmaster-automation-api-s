@@ -1,0 +1,174 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "array",
+
+      "items": {
+
+        "type": "object",
+
+        "required": [
+
+          "task_allocation_id",
+          "date",
+          "janitor_id",
+          "request_type",
+          "start_time",
+          "end_time",
+          "facility_id",
+          "template_id",
+          "template_name",
+          "task_description",
+          "facility_name",
+          "estimated_time",
+          "total_tasks",
+          "booths",
+          "floor_number",
+          "location_id",
+          "requires_task_image",
+          "block_name",
+          "pending_tasks",
+          "status",
+          "translated_status"
+        ],
+
+        "properties": {
+
+          "task_allocation_id": {
+            "type": "integer"
+          },
+
+          "date": {
+            "type": "string"
+          },
+
+          "janitor_id": {
+            "type": "integer"
+          },
+
+          "request_type": {
+            "type": "string"
+          },
+
+          "issue_description": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+
+          "start_time": {
+            "type": "string"
+          },
+
+          "end_time": {
+            "type": "string"
+          },
+
+          "facility_id": {
+            "type": "integer"
+          },
+
+          "template_id": {
+            "type": "integer"
+          },
+
+          "template_name": {
+            "type": "string"
+          },
+
+          "task_description": {
+            "type": "string"
+          },
+
+          "facility_name": {
+            "type": "string"
+          },
+
+          "facility_translation_found": {
+            "type": "boolean"
+          },
+
+          "location": {
+            "type": "string"
+          },
+
+          "location_translation_found": {
+            "type": "boolean"
+          },
+
+          "estimated_time": {
+            "type": "integer"
+          },
+
+          "total_tasks": {
+            "type": "integer"
+          },
+
+          "booths": {
+            "type": "integer"
+          },
+
+          "floor_number": {
+            "type": "integer"
+          },
+
+          "lat": {
+            "type": [
+              "number",
+              "null",
+              "string"
+            ]
+          },
+
+          "lng": {
+            "type": [
+              "number",
+              "null",
+              "string"
+            ]
+          },
+
+          "location_id": {
+            "type": "integer"
+          },
+
+          "requires_task_image": {
+            "type": "boolean"
+          },
+
+          "block_name": {
+            "type": "string"
+          },
+
+          "pending_tasks": {
+            "type": "string"
+          },
+
+          "status": {
+            "type": "string"
+          },
+
+          "translated_status": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

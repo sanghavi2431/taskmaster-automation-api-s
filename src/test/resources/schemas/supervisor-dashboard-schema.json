@@ -1,0 +1,157 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "array",
+
+      "items": {
+
+        "type": "object",
+
+        "required": [
+          "task_allocation_id",
+          "date",
+          "janitor_id",
+          "updated_at",
+          "request_type",
+          "start_time",
+          "end_time",
+          "facility_id",
+          "template_id",
+          "template_name",
+          "description",
+          "facility_name",
+          "estimated_time",
+          "total_tasks",
+          "booths",
+          "floor_number",
+          "location",
+          "janitor_name",
+          "block_name",
+          "requires_task_image",
+          "pending_tasks",
+          "status"
+        ],
+
+        "properties": {
+
+          "task_allocation_id": {
+            "type": "integer"
+          },
+
+          "date": {
+            "type": "string"
+          },
+
+          "janitor_id": {
+            "type": "integer"
+          },
+
+          "updated_at": {
+            "type": "string"
+          },
+
+          "request_type": {
+            "type": "string"
+          },
+
+          "start_time": {
+            "type": "string"
+          },
+
+          "end_time": {
+            "type": "string"
+          },
+
+          "facility_id": {
+            "type": "integer"
+          },
+
+          "template_id": {
+            "type": "integer"
+          },
+
+          "template_name": {
+            "type": "string"
+          },
+
+          "description": {
+            "type": "string"
+          },
+
+          "facility_name": {
+            "type": "string"
+          },
+
+          "estimated_time": {
+            "type": "integer"
+          },
+
+          "total_tasks": {
+            "type": "integer"
+          },
+
+          "booths": {
+            "type": "integer"
+          },
+
+          "floor_number": {
+            "type": "integer"
+          },
+
+          "location": {
+            "type": "string"
+          },
+
+          "lat": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+
+          "lng": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+
+          "janitor_name": {
+            "type": "string"
+          },
+
+          "block_name": {
+            "type": "string"
+          },
+
+          "requires_task_image": {
+            "type": "boolean"
+          },
+
+          "pending_tasks": {
+            "type": "string"
+          },
+
+          "status": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

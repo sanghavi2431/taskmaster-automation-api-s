@@ -1,0 +1,140 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "success",
+    "results"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "id",
+        "role_id",
+        "mobile",
+        "isRegister",
+        "rolesAccess",
+        "permissions",
+        "token",
+        "user_id",
+        "medusa_token",
+        "region_id",
+        "cart_id",
+        "medusa_sync_status"
+      ],
+
+      "properties": {
+
+        "id": {
+          "type": "integer"
+        },
+
+        "name": {
+          "type": ["string", "null"]
+        },
+
+        "role_id": {
+          "type": "integer"
+        },
+
+        "email": {
+          "type": ["string", "null"]
+        },
+
+        "mobile": {
+          "type": "string"
+        },
+
+        "shop_password": {
+          "type": "string"
+        },
+
+        "isRegister": {
+          "type": "integer"
+        },
+
+        "pincode": {
+          "type": ["string", "null"]
+        },
+
+        "city": {
+          "type": ["string", "null"]
+        },
+
+        "address": {
+          "type": ["string", "null"]
+        },
+
+        "woloo_id": {
+          "type": ["integer", "null"]
+        },
+
+        "host_facility": {
+          "type": ["string", "null"]
+        },
+
+        "host_location": {
+          "type": ["string", "null"]
+        },
+
+        "host_city": {
+          "type": ["string", "null"]
+        },
+
+        "lat": {
+          "type": ["string", "null"]
+        },
+
+        "lng": {
+          "type": ["string", "null"]
+        },
+
+        "facility_type": {
+          "type": "string"
+        },
+
+        "rolesAccess": {
+          "type": "string"
+        },
+
+        "permissions": {
+          "type": "string"
+        },
+
+        "token": {
+          "type": "string"
+        },
+
+        "user_id": {
+          "type": "integer"
+        },
+
+        "medusa_token": {
+          "type": "string"
+        },
+
+        "region_id": {
+          "type": "string"
+        },
+
+        "cart_id": {
+          "type": "string"
+        },
+
+        "medusa_sync_status": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

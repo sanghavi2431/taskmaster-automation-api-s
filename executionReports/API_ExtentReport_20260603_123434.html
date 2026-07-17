@@ -1,0 +1,1281 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>API Automation Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report dark">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">REST Assured Execution Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Jun 3, 2026 12:34:34 pm</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">janitorTaskCompletionFlowTest</p>
+            <p class="text-sm">
+              <span>12:34:35 pm</span> / <span>00:00:04:159</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">janitorTaskCompletionFlowTest</h5>
+<span class='badge badge-success'>06.03.2026 12:34:35 pm</span>
+<span class='badge badge-danger'>06.03.2026 12:34:39 pm</span>
+<span class='badge badge-default'>00:00:04:159</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:34:35 pm</td>
+        <td>
+          Supervisor Closure Task Validationflow
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:34:36 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 725 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "request_id": "44ef2276-88f2-4d52-a1f0-99a12d359dd7"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:34:37 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 199 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1813,
+        "name": "Raj d",
+        "mobile": "2226600041",
+        "role_id": 2,
+        "email": null,
+        "client": null,
+        "fcm_token": "eczYJhqNTLGlItsahHISSO:APA91bFLdSvhgVwjJTnYXFosDCdS8vujTKJy6jSXhBw3iGhOIUpf9x_nPncSIepjSwq8guDDplweJ3o_q3Ylwu8FZokFW6ccRjoZ8yb5nM_LUgoPwYmeD0M",
+        "client_id": 1007,
+        "client_name": null,
+        "expiry_date": "2026-08-26T04:51:11.537Z",
+        "plan_id": 5,
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTgxMywicm9sZV9pZCI6MiwiZW1haWwiOm51bGwsImNsaWVudF9pZCI6MTAwNywiaWF0IjoxNzgwNDcwMjc4LCJleHAiOjE3ODEwNzUwNzh9.kn7zvB-g-CQFhcDSpmdX28C7ueO38n3ZTPmGSoo_UUs",
+        "rolesaccess": [
+            
+        ],
+        "permissions": [
+            
+        ],
+        "language_codes": [
+            "en"
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:34:37 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 268 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "task_allocation_id": 484969,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.373Z",
+            "request_type": "Regular",
+            "start_time": "06:25 AM",
+            "end_time": "07:00 AM",
+            "facility_id": 1684,
+            "template_id": 1898,
+            "template_name": "1898 - Customize Task - 6B599F",
+            "description": "1898 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484968,
+            "date": "03-06-2026",
+            "janitor_id": 1810,
+            "updated_at": "2026-06-02T13:00:13.339Z",
+            "request_type": "Regular",
+            "start_time": "02:00 PM",
+            "end_time": "09:00 PM",
+            "facility_id": 1684,
+            "template_id": 1887,
+            "template_name": "1887 - Customize Task - 9C632D",
+            "description": "1887 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 420,
+            "total_tasks": 9,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "mslads l",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484970,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.412Z",
+            "request_type": "Regular",
+            "start_time": "03:30 PM",
+            "end_time": "03:45 PM",
+            "facility_id": 1684,
+            "template_id": 1893,
+            "template_name": "1893 - Customize Task - 661845",
+            "description": "1893 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 15,
+            "total_tasks": 1,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484971,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.451Z",
+            "request_type": "Regular",
+            "start_time": "04:00 PM",
+            "end_time": "04:35 PM",
+            "facility_id": 1684,
+            "template_id": 1894,
+            "template_name": "1894 - Customize Task - AF33F5",
+            "description": "1894 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484972,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.489Z",
+            "request_type": "Regular",
+            "start_time": "04:35 PM",
+            "end_time": "05:10 PM",
+            "facility_id": 1684,
+            "template_id": 1895,
+            "template_name": "1895 - Customize Task - 5F44BA",
+            "description": "1895 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484973,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.527Z",
+            "request_type": "Regular",
+            "start_time": "05:15 PM",
+            "end_time": "05:50 PM",
+            "facility_id": 1684,
+            "template_id": 1896,
+            "template_name": "1896 - Customize Task - E281EC",
+            "description": "1896 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484974,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.566Z",
+            "request_type": "Regular",
+            "start_time": "05:50 PM",
+            "end_time": "06:25 PM",
+            "facility_id": 1684,
+            "template_id": 1897,
+            "template_name": "1897 - Customize Task - BC71A9",
+            "description": "1897 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484975,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.604Z",
+            "request_type": "Regular",
+            "start_time": "06:25 PM",
+            "end_time": "07:00 PM",
+            "facility_id": 1684,
+            "template_id": 1899,
+            "template_name": "1899 - Customize Task - BDCA18",
+            "description": "1899 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Request for closure"
+        },
+        {
+            "task_allocation_id": 484976,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.647Z",
+            "request_type": "Regular",
+            "start_time": "07:00 PM",
+            "end_time": "07:35 PM",
+            "facility_id": 1684,
+            "template_id": 1900,
+            "template_name": "1900 - Customize Task - 2FB2B3",
+            "description": "1900 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:34:38 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 191 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "id": 1813,
+            "name": "Raj d",
+            "start_time": null,
+            "end_time": null,
+            "gender": "Male",
+            "mobile": "2226600041",
+            "status": true,
+            "role_id": 2,
+            "address": "null",
+            "city": "",
+            "documents": {
+                
+            },
+            "email": null,
+            "client": null,
+            "fcm_token": "eczYJhqNTLGlItsahHISSO:APA91bFLdSvhgVwjJTnYXFosDCdS8vujTKJy6jSXhBw3iGhOIUpf9x_nPncSIepjSwq8guDDplweJ3o_q3Ylwu8FZokFW6ccRjoZ8yb5nM_LUgoPwYmeD0M",
+            "client_id": 1007,
+            "password": "$2b$12$7RHEBEGR8b744ktAJ8MKJukYJBI7W/R.ed1pHetFiWXhBPVzd3ShK",
+            "rolesaccess": null,
+            "permissions": null,
+            "profile_image": null,
+            "language_codes": [
+                "en"
+            ]
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:34:38 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 218 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "data": [
+            {
+                "id": 1815,
+                "role_id": 1,
+                "name": "villan",
+                "mobile": "2226600043",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 804,
+                "cluster_name": "CLUST001 (2226600041)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday"
+                        ],
+                        "task_id": 1886,
+                        "end_time": "2026-06-01T16:35:00",
+                        "start_time": "2026-06-01T16:00:00",
+                        "task_names": [
+                            "Toilet Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "jana hotel",
+                        "facility_type": "other1"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday"
+                        ],
+                        "task_id": 1887,
+                        "end_time": "2026-06-01T17:10:00",
+                        "start_time": "2026-06-01T16:35:00",
+                        "task_names": [
+                            "Toilet Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "jana hotel",
+                        "facility_type": "other1"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday"
+                        ],
+                        "task_id": 1888,
+                        "end_time": "2026-06-01T17:50:00",
+                        "start_time": "2026-06-01T17:15:00",
+                        "task_names": [
+                            "Toilet Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "jana hotel",
+                        "facility_type": "other1"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday"
+                        ],
+                        "task_id": 1889,
+                        "end_time": "2026-06-01T18:25:00",
+                        "start_time": "2026-06-01T17:50:00",
+                        "task_names": [
+                            "Toilet Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "jana hotel",
+                        "facility_type": "other1"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday"
+                        ],
+                        "task_id": 1890,
+                        "end_time": "2026-06-01T07:00:00",
+                        "start_time": "2026-06-01T06:25:00",
+                        "task_names": [
+                            "Toilet Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "jana hotel",
+                        "facility_type": "other1"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday"
+                        ],
+                        "task_id": 1891,
+                        "end_time": "2026-06-01T19:00:00",
+                        "start_time": "2026-06-01T18:25:00",
+                        "task_names": [
+                            "Toilet Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "jana hotel",
+                        "facility_type": "other1"
+                    },
+                    {
+                        "days": [
+                            "Tuesday",
+                            "Monday"
+                        ],
+                        "task_id": 1892,
+                        "end_time": "2026-06-01T19:35:00",
+                        "start_time": "2026-06-01T19:00:00",
+                        "task_names": [
+                            "Toilet Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "jana hotel",
+                        "facility_type": "other1"
+                    },
+                    {
+                        "days": [
+                            "Thursday",
+                            "Friday"
+                        ],
+                        "task_id": 1884,
+                        "end_time": "2026-05-28T17:35:00",
+                        "start_time": "2026-05-28T17:00:00",
+                        "task_names": [
+                            "Sweeping",
+                            "Toilet Cleaning"
+                        ],
+                        "facility_name": "jana hotel",
+                        "facility_type": "other1"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday"
+                        ],
+                        "task_id": 1885,
+                        "end_time": "2026-06-01T15:45:00",
+                        "start_time": "2026-06-01T15:30:00",
+                        "task_names": [
+                            "Toilet Cleaning"
+                        ],
+                        "facility_name": "jana hotel",
+                        "facility_type": "other1"
+                    }
+                ],
+                "total": 5,
+                "isClientIsSupervisor": false,
+                "isPresent": true
+            },
+            {
+                "id": 1814,
+                "role_id": 1,
+                "name": "rosd",
+                "mobile": "2226600042",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 804,
+                "cluster_name": "CLUST001 (2226600041)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Thursday",
+                            "Friday"
+                        ],
+                        "task_id": 1882,
+                        "end_time": "2026-05-28T20:00:00",
+                        "start_time": "2026-05-28T13:00:00",
+                        "task_names": [
+                            "Kitchen Cleaning",
+                            "Deep Cleaning",
+                            "Laundry",
+                            "Dusting",
+                            "Sweeping",
+                            "Mopping",
+                            "Bathroom Cleaning",
+                            "Toilet Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "vaaa",
+                        "facility_type": "others 3"
+                    },
+                    {
+                        "days": [
+                            "Thursday",
+                            "Friday"
+                        ],
+                        "task_id": 1883,
+                        "end_time": "2026-05-28T03:00:00",
+                        "start_time": "2026-05-28T20:00:00",
+                        "task_names": [
+                            "Kitchen Cleaning",
+                            "Deep Cleaning",
+                            "Laundry",
+                            "Dusting",
+                            "Sweeping",
+                            "Mopping",
+                            "Bathroom Cleaning",
+                            "Toilet Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "vaaa",
+                        "facility_type": "others 3"
+                    }
+                ],
+                "total": 5,
+                "isClientIsSupervisor": false,
+                "isPresent": true
+            },
+            {
+                "id": 1812,
+                "role_id": 1,
+                "name": "kala",
+                "mobile": "9626409660",
+                "city": "",
+                "gender": "Female",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 804,
+                "cluster_name": "CLUST001 (2226600041)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Thursday",
+                            "Friday"
+                        ],
+                        "task_id": 1880,
+                        "end_time": "2026-05-28T21:00:00",
+                        "start_time": "2026-05-28T14:00:00",
+                        "task_names": [
+                            "Kitchen Cleaning",
+                            "Deep Cleaning",
+                            "Laundry",
+                            "Dusting",
+                            "Sweeping",
+                            "Mopping",
+                            "Bathroom Cleaning",
+                            "Toilet Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "vija",
+                        "facility_type": "others2"
+                    },
+                    {
+                        "days": [
+                            "Thursday",
+                            "Friday"
+                        ],
+                        "task_id": 1881,
+                        "end_time": "2026-05-28T04:00:00",
+                        "start_time": "2026-05-28T21:00:00",
+                        "task_names": [
+                            "Kitchen Cleaning",
+                            "Deep Cleaning",
+                            "Laundry",
+                            "Dusting",
+                            "Sweeping",
+                            "Mopping",
+                            "Bathroom Cleaning",
+                            "Toilet Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "vija",
+                        "facility_type": "others2"
+                    }
+                ],
+                "total": 5,
+                "isClientIsSupervisor": false,
+                "isPresent": true
+            },
+            {
+                "id": 1810,
+                "role_id": 1,
+                "name": "mslads l",
+                "mobile": "7975433799",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 804,
+                "cluster_name": "CLUST001 (2226600041)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday"
+                        ],
+                        "task_id": 1879,
+                        "end_time": "2026-05-28T21:00:00",
+                        "start_time": "2026-05-28T14:00:00",
+                        "task_names": [
+                            "Kitchen Cleaning",
+                            "Deep Cleaning",
+                            "Laundry",
+                            "Dusting",
+                            "Sweeping",
+                            "Mopping",
+                            "Bathroom Cleaning",
+                            "Toilet Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "jana hotel",
+                        "facility_type": "other1"
+                    }
+                ],
+                "total": 5,
+                "isClientIsSupervisor": false,
+                "isPresent": true
+            },
+            {
+                "id": 1809,
+                "role_id": 1,
+                "name": "babu c",
+                "mobile": "9626409880",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 804,
+                "cluster_name": "CLUST001 (2226600041)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Wednesday",
+                            "Thursday"
+                        ],
+                        "task_id": 1878,
+                        "end_time": "2026-05-28T20:05:00",
+                        "start_time": "2026-05-28T19:00:00",
+                        "task_names": [
+                            "Sweeping",
+                            "Mopping",
+                            "Toilet Cleaning"
+                        ],
+                        "facility_name": "jana hotel",
+                        "facility_type": "other1"
+                    }
+                ],
+                "total": 5,
+                "isClientIsSupervisor": false,
+                "isPresent": false
+            }
+        ],
+        "total": 5
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:34:38 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 211 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "task_status": [
+            {
+                "status": 1,
+                "task_id": "109",
+                "task_name": "Dish Washing"
+            },
+            {
+                "status": 1,
+                "task_id": "115",
+                "task_name": "Toilet Cleaning"
+            }
+        ],
+        "task_images": [
+            "https://storage.googleapis.com/woloo-taskmanagement-s3bucket/Images/Tasks/selfi.jpg"
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:34:38 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 291 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "current_Task_status": 4
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>12:34:39 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 268 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "task_allocation_id": 484969,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.373Z",
+            "request_type": "Regular",
+            "start_time": "06:25 AM",
+            "end_time": "07:00 AM",
+            "facility_id": 1684,
+            "template_id": 1898,
+            "template_name": "1898 - Customize Task - 6B599F",
+            "description": "1898 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484968,
+            "date": "03-06-2026",
+            "janitor_id": 1810,
+            "updated_at": "2026-06-02T13:00:13.339Z",
+            "request_type": "Regular",
+            "start_time": "02:00 PM",
+            "end_time": "09:00 PM",
+            "facility_id": 1684,
+            "template_id": 1887,
+            "template_name": "1887 - Customize Task - 9C632D",
+            "description": "1887 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 420,
+            "total_tasks": 9,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "mslads l",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484970,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.412Z",
+            "request_type": "Regular",
+            "start_time": "03:30 PM",
+            "end_time": "03:45 PM",
+            "facility_id": 1684,
+            "template_id": 1893,
+            "template_name": "1893 - Customize Task - 661845",
+            "description": "1893 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 15,
+            "total_tasks": 1,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484971,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.451Z",
+            "request_type": "Regular",
+            "start_time": "04:00 PM",
+            "end_time": "04:35 PM",
+            "facility_id": 1684,
+            "template_id": 1894,
+            "template_name": "1894 - Customize Task - AF33F5",
+            "description": "1894 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484972,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.489Z",
+            "request_type": "Regular",
+            "start_time": "04:35 PM",
+            "end_time": "05:10 PM",
+            "facility_id": 1684,
+            "template_id": 1895,
+            "template_name": "1895 - Customize Task - 5F44BA",
+            "description": "1895 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484973,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.527Z",
+            "request_type": "Regular",
+            "start_time": "05:15 PM",
+            "end_time": "05:50 PM",
+            "facility_id": 1684,
+            "template_id": 1896,
+            "template_name": "1896 - Customize Task - E281EC",
+            "description": "1896 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484974,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.566Z",
+            "request_type": "Regular",
+            "start_time": "05:50 PM",
+            "end_time": "06:25 PM",
+            "facility_id": 1684,
+            "template_id": 1897,
+            "template_name": "1897 - Customize Task - BC71A9",
+            "description": "1897 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 484975,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.604Z",
+            "request_type": "Regular",
+            "start_time": "06:25 PM",
+            "end_time": "07:00 PM",
+            "facility_id": 1684,
+            "template_id": 1899,
+            "template_name": "1899 - Customize Task - BDCA18",
+            "description": "1899 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Completed"
+        },
+        {
+            "task_allocation_id": 484976,
+            "date": "03-06-2026",
+            "janitor_id": 1815,
+            "updated_at": "2026-06-02T13:00:13.647Z",
+            "request_type": "Regular",
+            "start_time": "07:00 PM",
+            "end_time": "07:35 PM",
+            "facility_id": 1684,
+            "template_id": 1900,
+            "template_name": "1900 - Customize Task - 2FB2B3",
+            "description": "1900 - Customize Task",
+            "facility_name": "jana hotel",
+            "estimated_time": 35,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "RAMANUJAN COLLEGE, Kalkaji, New Delhi, Delhi, India",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "villan",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>12:34:39 pm</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Jun 3, 2026 12:34:34 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Jun 3, 2026 12:34:39 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>1</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>0</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'>
+<b>1</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='0%'><b>0</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='10%'><b>1</b> events passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> events failed,
+<b data-tooltip='%'>9</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"janitorTaskCompletionFlowTest":4.159
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Framework</td>
+<td>REST Assured + TestNG</td>
+</tr>
+<tr>
+<td>OS</td>
+<td>Windows 11</td>
+</tr>
+<tr>
+<td>Java Version</td>
+<td>23.0.2</td>
+</tr>
+<tr>
+<td>Execution Time</td>
+<td>20260603_123434</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 1,
+failParent: 0,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 1,
+failEvents: 0,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 9
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

@@ -1,0 +1,95 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "additionalProperties": false,
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "additionalProperties": false,
+
+      "required": [
+        "message",
+        "order_id",
+        "payment_id",
+        "transaction_id",
+        "subscriptions"
+      ],
+
+      "properties": {
+
+        "message": {
+          "type": "string"
+        },
+
+        "order_id": {
+          "type": "string"
+        },
+
+        "payment_id": {
+          "type": "string"
+        },
+
+        "transaction_id": {
+          "type": "integer"
+        },
+
+        "subscriptions": {
+
+          "type": "array",
+
+          "minItems": 1,
+
+          "items": {
+
+            "type": "object",
+
+            "additionalProperties": false,
+
+            "required": [
+              "id",
+              "facility_id",
+              "start_date",
+              "end_date"
+            ],
+
+            "properties": {
+
+              "id": {
+                "type": "integer"
+              },
+
+              "facility_id": {
+                "type": "integer"
+              },
+
+              "start_date": {
+                "type": "string",
+                "format": "date-time"
+              },
+
+              "end_date": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

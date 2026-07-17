@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "array",
+
+      "minItems": 1,
+
+      "items": {
+
+        "type": "object",
+
+        "required": [
+          "language_code",
+          "language_name_en",
+          "language_name_native"
+        ],
+
+        "properties": {
+
+          "language_code": {
+            "type": "string"
+          },
+
+          "language_name_en": {
+            "type": "string"
+          },
+
+          "language_name_native": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

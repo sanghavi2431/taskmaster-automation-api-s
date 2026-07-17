@@ -1,0 +1,2526 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>API Automation Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report dark">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">REST Assured Execution Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Jun 10, 2026 06:58:35 pm</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('exception-view')">
+<a id="nav-exception" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bug"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="fail" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Tc02_supervisorLoginTest</p>
+            <p class="text-sm">
+              <span>6:58:35 pm</span> / <span>00:00:07:890</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">Tc02_supervisorLoginTest</h5>
+<span class='badge badge-success'>06.10.2026 6:58:35 pm</span>
+<span class='badge badge-danger'>06.10.2026 6:58:43 pm</span>
+<span class='badge badge-default'>00:00:07:890</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:36 pm</td>
+        <td>
+          Supervisor Reassign Task Flow
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:37 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/users/sendOTP<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"mobileNumber":"5558800081"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:39 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 1529 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "request_id": "3ca4f1f7-7b3a-4d08-bd13-512dc531354a"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:40 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/users/verifyOTP<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"request_id":"3ca4f1f7-7b3a-4d08-bd13-512dc531354a","otp":"1234"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:41 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 379 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1853,
+        "name": "Mani",
+        "mobile": "5558800081",
+        "role_id": 2,
+        "email": null,
+        "client": null,
+        "fcm_token": null,
+        "client_id": 1022,
+        "client_name": null,
+        "expiry_date": "2026-09-08T13:16:52.070Z",
+        "plan_id": null,
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTg1Mywicm9sZV9pZCI6MiwiZW1haWwiOm51bGwsImNsaWVudF9pZCI6MTAyMiwiaWF0IjoxNzgxMDk4MTIxLCJleHAiOjE3ODE3MDI5MjF9.rMC3h5N9OB88wdL8hje99w25NVIFCsEWC5Mqb2UZ_yY",
+        "rolesaccess": [
+            
+        ],
+        "permissions": [
+            
+        ],
+        "language_codes": [
+            "en"
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:41 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/supervisor_dashboard<br><b>METHOD:</b> GET<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>No Query Params</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:41 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 484 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "task_allocation_id": 487448,
+            "date": "10-06-2026",
+            "janitor_id": 1854,
+            "updated_at": "2026-06-10T07:46:56.513Z",
+            "request_type": "Regular",
+            "start_time": "10:10 PM",
+            "end_time": "11:00 PM",
+            "facility_id": 1700,
+            "template_id": 1946,
+            "template_name": "1946 - Customize Task - FFC6CA",
+            "description": "1946 - Customize Task",
+            "facility_name": "Hyna Home1",
+            "estimated_time": 50,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "Vellore",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "Dina",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 487449,
+            "date": "10-06-2026",
+            "janitor_id": 1854,
+            "updated_at": "2026-06-10T07:46:56.562Z",
+            "request_type": "Regular",
+            "start_time": "11:00 PM",
+            "end_time": "11:50 PM",
+            "facility_id": 1700,
+            "template_id": 1945,
+            "template_name": "1945 - Customize Task - 594C45",
+            "description": "1945 - Customize Task",
+            "facility_name": "Hyna Home1",
+            "estimated_time": 50,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "Vellore",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "Dina",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:41 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/clusterListBySupervisorId<br><b>METHOD:</b> GET<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>No Query Params</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:42 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 335 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "cluster_id": 817,
+            "cluster_name": "CLUST001 (5558800081)",
+            "pincode": null,
+            "pending_tasks": "2",
+            "completed_tasks": "0",
+            "ongoing_tasks": "0",
+            "accepted_tasks": "0",
+            "reopen_tasks": "0",
+            "requestforclosuer_tasks": "0",
+            "rejects_tasks": "0",
+            "total_tasks": "2"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:42 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/getAllUser<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"client_id":1022,"role_id":1}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:42 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 375 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "data": [
+            {
+                "id": 1854,
+                "role_id": 1,
+                "name": "Dina",
+                "mobile": "5558800082",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 817,
+                "cluster_name": "CLUST001 (5558800081)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1937,
+                        "end_time": "2026-06-10T23:50:00",
+                        "start_time": "2026-06-10T23:00:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1938,
+                        "end_time": "2026-06-10T23:00:00",
+                        "start_time": "2026-06-10T22:10:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    }
+                ],
+                "total": 1,
+                "isClientIsSupervisor": false,
+                "isPresent": false
+            }
+        ],
+        "total": 1
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:42 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/taskAllocation/getTaskDashboard<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"type":"today","janitor_id":"1854"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:43 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 407 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "Janitor_efficiency": {
+            "totaltask": [
+                "2"
+            ],
+            "category": [
+                "Hyna Home1"
+            ],
+            "unit": "facility",
+            "closedtask": [
+                "0"
+            ]
+        },
+        "Task_status_distribution": {
+            "facility": "All Facility",
+            "pending_count": "2",
+            "accepted_count": "0",
+            "ongoing_count": "0",
+            "completed_count": "0",
+            "closure_count": "0",
+            "rejected_count": "0",
+            "completed_percentage": "0%",
+            "pending_percentage": "100%",
+            "accepted_percentage": "0%",
+            "ongoing_percentage": "0%",
+            "closure_percentage": "0%",
+            "rejected_percentage": "0%"
+        },
+        "total_rewards_points": {
+            "key": "Total Points Earned",
+            "value": 2000
+        },
+        "Task_monitoring": [
+            {
+                "allocation_id": 487449,
+                "template_id": 1945,
+                "start_time": "2026-06-10T17:30:00.000Z",
+                "janitor_name": "Dina",
+                "status": "Pending",
+                "task_names": [
+                    "Dish Washing",
+                    "Bathroom Cleaning"
+                ],
+                "task_template_name": "Customize Task - 594C45"
+            },
+            {
+                "allocation_id": 487448,
+                "template_id": 1946,
+                "start_time": "2026-06-10T16:40:00.000Z",
+                "janitor_name": "Dina",
+                "status": "Pending",
+                "task_names": [
+                    "Dish Washing",
+                    "Bathroom Cleaning"
+                ],
+                "task_template_name": "Customize Task - FFC6CA"
+            }
+        ],
+        "task_closure_pending": 2,
+        "Attendance_monitoring": {
+            "attendance_percentage": "0.00"
+        },
+        "start_time": "",
+        "end_time": "",
+        "WAH_SCORE_URL": "https://woloo-prod.s3.ap-south-1.amazonaws.com/Cibil_Images/fair.png"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:43 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/clusterList<br><b>METHOD:</b> GET<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>No Query Params</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:43 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 375 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "cluster_id": 817,
+            "cluster_name": "CLUST001 (5558800081)"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>6:58:43 pm</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.AssertionError: Cluster name format invalid expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at validators_supervisor.ClusterListValidator.validateClusters(ClusterListValidator.java:96)
+	at validators_supervisor.ClusterListValidator.validate(ClusterListValidator.java:55)
+	at workflow.SupervisorTaskValidationFlow.validateClusterAndFacility(SupervisorTaskValidationFlow.java:201)
+	at workflow.SupervisorTaskValidationFlow.supervisorTaskAssignFlow(SupervisorTaskValidationFlow.java:51)
+	at clientApiFlowTest.ClientAccountSetupFlowTest.Tc02_supervisorLoginTest(ClientAccountSetupFlowTest.java:59)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Tc02_supervisorLoginTest</p>
+            <p class="text-sm">
+              <span>6:58:43 pm</span> / <span>00:00:04:211</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">Tc02_supervisorLoginTest</h5>
+<span class='badge badge-success'>06.10.2026 6:58:43 pm</span>
+<span class='badge badge-danger'>06.10.2026 6:58:48 pm</span>
+<span class='badge badge-default'>00:00:04:211</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:44 pm</td>
+        <td>
+          Supervisor Reassign Task Flow
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:44 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/users/sendOTP<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"mobileNumber":"5558800092"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:45 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 400 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "request_id": "d4d6a5bf-61d1-480e-87f9-cd97a94cbce5"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:45 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/users/verifyOTP<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"request_id":"d4d6a5bf-61d1-480e-87f9-cd97a94cbce5","otp":"1234"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:45 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 419 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1855,
+        "name": "Mani",
+        "mobile": "5558800092",
+        "role_id": 2,
+        "email": null,
+        "client": null,
+        "fcm_token": null,
+        "client_id": 1023,
+        "client_name": null,
+        "expiry_date": "2026-09-08T13:17:02.549Z",
+        "plan_id": null,
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTg1NSwicm9sZV9pZCI6MiwiZW1haWwiOm51bGwsImNsaWVudF9pZCI6MTAyMywiaWF0IjoxNzgxMDk4MTI1LCJleHAiOjE3ODE3MDI5MjV9.cAHQWThJG2RjC9S1SCY_WQYAjvMOO2UhsNRLca26CYk",
+        "rolesaccess": [
+            
+        ],
+        "permissions": [
+            
+        ],
+        "language_codes": [
+            "en"
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:45 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/supervisor_dashboard<br><b>METHOD:</b> GET<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>No Query Params</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:46 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 407 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "task_allocation_id": 487450,
+            "date": "10-06-2026",
+            "janitor_id": 1856,
+            "updated_at": "2026-06-10T07:47:06.615Z",
+            "request_type": "Regular",
+            "start_time": "10:10 PM",
+            "end_time": "11:00 PM",
+            "facility_id": 1701,
+            "template_id": 1948,
+            "template_name": "1948 - Customize Task - DE102B",
+            "description": "1948 - Customize Task",
+            "facility_name": "Hyna Home1",
+            "estimated_time": 50,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "Vellore",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "Dina",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 487451,
+            "date": "10-06-2026",
+            "janitor_id": 1856,
+            "updated_at": "2026-06-10T07:47:06.651Z",
+            "request_type": "Regular",
+            "start_time": "11:00 PM",
+            "end_time": "11:50 PM",
+            "facility_id": 1701,
+            "template_id": 1947,
+            "template_name": "1947 - Customize Task - D94E8D",
+            "description": "1947 - Customize Task",
+            "facility_name": "Hyna Home1",
+            "estimated_time": 50,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "Vellore",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "Dina",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:46 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/clusterListBySupervisorId<br><b>METHOD:</b> GET<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>No Query Params</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:46 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 380 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "cluster_id": 818,
+            "cluster_name": "CLUST001 (5558800091)",
+            "pincode": null,
+            "pending_tasks": "2",
+            "completed_tasks": "0",
+            "ongoing_tasks": "0",
+            "accepted_tasks": "0",
+            "reopen_tasks": "0",
+            "requestforclosuer_tasks": "0",
+            "rejects_tasks": "0",
+            "total_tasks": "2"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:46 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/getAllUser<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"client_id":1023,"role_id":1}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:47 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 410 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "data": [
+            {
+                "id": 1856,
+                "role_id": 1,
+                "name": "Dina",
+                "mobile": "5558800093",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 818,
+                "cluster_name": "CLUST001 (5558800091)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1939,
+                        "end_time": "2026-06-10T23:50:00",
+                        "start_time": "2026-06-10T23:00:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1940,
+                        "end_time": "2026-06-10T23:00:00",
+                        "start_time": "2026-06-10T22:10:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    }
+                ],
+                "total": 1,
+                "isClientIsSupervisor": false,
+                "isPresent": false
+            }
+        ],
+        "total": 1
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:47 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/taskAllocation/getTaskDashboard<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"type":"today","janitor_id":"1856"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:47 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 353 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "Janitor_efficiency": {
+            "totaltask": [
+                "2"
+            ],
+            "category": [
+                "Hyna Home1"
+            ],
+            "unit": "facility",
+            "closedtask": [
+                "0"
+            ]
+        },
+        "Task_status_distribution": {
+            "facility": "All Facility",
+            "pending_count": "2",
+            "accepted_count": "0",
+            "ongoing_count": "0",
+            "completed_count": "0",
+            "closure_count": "0",
+            "rejected_count": "0",
+            "completed_percentage": "0%",
+            "pending_percentage": "100%",
+            "accepted_percentage": "0%",
+            "ongoing_percentage": "0%",
+            "closure_percentage": "0%",
+            "rejected_percentage": "0%"
+        },
+        "total_rewards_points": {
+            "key": "Total Points Earned",
+            "value": 2000
+        },
+        "Task_monitoring": [
+            {
+                "allocation_id": 487451,
+                "template_id": 1947,
+                "start_time": "2026-06-10T17:30:00.000Z",
+                "janitor_name": "Dina",
+                "status": "Pending",
+                "task_names": [
+                    "Dish Washing",
+                    "Bathroom Cleaning"
+                ],
+                "task_template_name": "Customize Task - D94E8D"
+            },
+            {
+                "allocation_id": 487450,
+                "template_id": 1948,
+                "start_time": "2026-06-10T16:40:00.000Z",
+                "janitor_name": "Dina",
+                "status": "Pending",
+                "task_names": [
+                    "Dish Washing",
+                    "Bathroom Cleaning"
+                ],
+                "task_template_name": "Customize Task - DE102B"
+            }
+        ],
+        "task_closure_pending": 2,
+        "Attendance_monitoring": {
+            "attendance_percentage": "0.00"
+        },
+        "start_time": "",
+        "end_time": "",
+        "WAH_SCORE_URL": "https://woloo-prod.s3.ap-south-1.amazonaws.com/Cibil_Images/fair.png"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:47 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/clusterList<br><b>METHOD:</b> GET<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>No Query Params</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:48 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 437 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "cluster_id": 818,
+            "cluster_name": "CLUST001 (5558800091)"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>6:58:48 pm</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.AssertionError: Cluster name format invalid expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at validators_supervisor.ClusterListValidator.validateClusters(ClusterListValidator.java:96)
+	at validators_supervisor.ClusterListValidator.validate(ClusterListValidator.java:55)
+	at workflow.SupervisorTaskValidationFlow.validateClusterAndFacility(SupervisorTaskValidationFlow.java:201)
+	at workflow.SupervisorTaskValidationFlow.supervisorTaskAssignFlow(SupervisorTaskValidationFlow.java:51)
+	at clientApiFlowTest.ClientAccountSetupFlowTest.Tc02_supervisorLoginTest(ClientAccountSetupFlowTest.java:59)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Tc03_janitorTaskCompletionFlowTest</p>
+            <p class="text-sm">
+              <span>6:58:48 pm</span> / <span>00:00:03:341</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">Tc03_janitorTaskCompletionFlowTest</h5>
+<span class='badge badge-success'>06.10.2026 6:58:48 pm</span>
+<span class='badge badge-danger'>06.10.2026 6:58:51 pm</span>
+<span class='badge badge-default'>00:00:03:341</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:49 pm</td>
+        <td>
+          Taskbuddy Task Completion Flow
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:49 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/users/sendOTP<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"mobileNumber":"5558800082"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:49 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 384 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "request_id": "410b817a-0d84-4be6-b2e7-74350c34a4d0"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:49 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/users/verifyOTP<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"request_id":"410b817a-0d84-4be6-b2e7-74350c34a4d0","otp":"1234"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:50 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 420 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1854,
+        "name": "Dina",
+        "mobile": "5558800082",
+        "role_id": 1,
+        "email": null,
+        "client": null,
+        "fcm_token": null,
+        "client_id": 1022,
+        "client_name": null,
+        "expiry_date": "2026-09-08T13:16:52.070Z",
+        "plan_id": null,
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTg1NCwicm9sZV9pZCI6MSwiZW1haWwiOm51bGwsImNsaWVudF9pZCI6MTAyMiwiaWF0IjoxNzgxMDk4MTMwLCJleHAiOjE3ODE3MDI5MzB9.YpPM7Or3x1DlLPj61QkHp_7Kgcl2wey99C3Bddkn7G4",
+        "rolesaccess": [
+            
+        ],
+        "permissions": [
+            
+        ],
+        "language_codes": [
+            "hi"
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:50 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/getUserByID<br><b>METHOD:</b> GET<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{id=1854}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:50 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 370 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "start_time": null,
+        "end_time": null,
+        "gender": {
+            "label": "Male",
+            "value": 0
+        },
+        "mobile": "5558800082",
+        "address": "null",
+        "city": "",
+        "profile_image": "",
+        "status": {
+            "label": "ACTIVE",
+            "value": true
+        },
+        "role_id": 1,
+        "email": null,
+        "client_id": 1022,
+        "language_codes": [
+            "hi"
+        ],
+        "client_name": {
+            "label": "",
+            "value": 1022
+        },
+        "first_name": "Dina",
+        "last_name": "",
+        "pan_image": "",
+        "aadhar_image": "",
+        "wish_certificate_image": "",
+        "cluster": [
+            {
+                "value": 817,
+                "label": "CLUST001 (5558800081)"
+            }
+        ],
+        "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:50 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/taskAllocation/getTaskDashboard<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"type":"today","janitor_id":"1854"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:50 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 379 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "Janitor_efficiency": {
+            "totaltask": [
+                "2"
+            ],
+            "category": [
+                "Hyna Home1"
+            ],
+            "unit": "facility",
+            "closedtask": [
+                "0"
+            ]
+        },
+        "Task_status_distribution": {
+            "facility": "All Facility",
+            "pending_count": "2",
+            "accepted_count": "0",
+            "ongoing_count": "0",
+            "completed_count": "0",
+            "closure_count": "0",
+            "rejected_count": "0",
+            "completed_percentage": "0%",
+            "pending_percentage": "100%",
+            "accepted_percentage": "0%",
+            "ongoing_percentage": "0%",
+            "closure_percentage": "0%",
+            "rejected_percentage": "0%"
+        },
+        "total_rewards_points": {
+            "key": "Total Points Earned",
+            "value": 2000
+        },
+        "Task_monitoring": [
+            {
+                "allocation_id": 487449,
+                "template_id": 1945,
+                "start_time": "2026-06-10T17:30:00.000Z",
+                "janitor_name": "Dina",
+                "status": "Pending",
+                "task_names": [
+                    "Dish Washing",
+                    "Bathroom Cleaning"
+                ],
+                "task_template_name": "Customize Task - 594C45"
+            },
+            {
+                "allocation_id": 487448,
+                "template_id": 1946,
+                "start_time": "2026-06-10T16:40:00.000Z",
+                "janitor_name": "Dina",
+                "status": "Pending",
+                "task_names": [
+                    "Dish Washing",
+                    "Bathroom Cleaning"
+                ],
+                "task_template_name": "Customize Task - FFC6CA"
+            }
+        ],
+        "task_closure_pending": 2,
+        "Attendance_monitoring": {
+            "attendance_percentage": "0.00"
+        },
+        "start_time": "",
+        "end_time": "",
+        "WAH_SCORE_URL": "https://woloo-prod.s3.ap-south-1.amazonaws.com/Cibil_Images/fair.png"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:50 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/taskAllocation/getAllTaskByJanitorId<br><b>METHOD:</b> GET<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>No Query Parameters</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:51 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 431 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "task_allocation_id": 487448,
+            "date": "10-06-2026",
+            "janitor_id": 1854,
+            "request_type": "Regular",
+            "issue_description": null,
+            "start_time": "10:10 PM",
+            "end_time": "11:00 PM",
+            "facility_id": 1700,
+            "template_id": 1946,
+            "template_name": "1946 - कस्टमाइज़ टास्क - FFC6CA",
+            "task_description": "1946 - Customize Task",
+            "facility_name": "हाइना होम1",
+            "facility_translation_found": true,
+            "location": "वेल्लोर",
+            "location_translation_found": true,
+            "estimated_time": 50,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "lat": null,
+            "lng": null,
+            "location_id": 1447,
+            "requires_task_image": true,
+            "block_name": "BLD001",
+            "pending_tasks": "0",
+            "status": "Pending",
+            "translated_status": "लंबित"
+        },
+        {
+            "task_allocation_id": 487449,
+            "date": "10-06-2026",
+            "janitor_id": 1854,
+            "request_type": "Regular",
+            "issue_description": null,
+            "start_time": "11:00 PM",
+            "end_time": "11:50 PM",
+            "facility_id": 1700,
+            "template_id": 1945,
+            "template_name": "1945 - कस्टमाइज़ टास्क - 594C45",
+            "task_description": "1945 - Customize Task",
+            "facility_name": "हाइना होम1",
+            "facility_translation_found": true,
+            "location": "वेल्लोर",
+            "location_translation_found": true,
+            "estimated_time": 50,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "lat": null,
+            "lng": null,
+            "location_id": 1447,
+            "requires_task_image": true,
+            "block_name": "BLD001",
+            "pending_tasks": "0",
+            "status": "Pending",
+            "translated_status": "लंबित"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>6:58:51 pm</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.AssertionError: No matching task found for : null
+	at org.testng.Assert.fail(Assert.java:111)
+	at validator.TaskAllocationUtils.fetchJanitorTaskDetails(TaskAllocationUtils.java:115)
+	at workflow.TaskbuddyLoginFlowTest.loadTaskDetails(TaskbuddyLoginFlowTest.java:119)
+	at workflow.TaskbuddyLoginFlowTest.janitorTaskFlow(TaskbuddyLoginFlowTest.java:37)
+	at clientApiFlowTest.ClientAccountSetupFlowTest.Tc03_janitorTaskCompletionFlowTest(ClientAccountSetupFlowTest.java:81)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Tc03_janitorTaskCompletionFlowTest</p>
+            <p class="text-sm">
+              <span>6:58:51 pm</span> / <span>00:00:03:276</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">Tc03_janitorTaskCompletionFlowTest</h5>
+<span class='badge badge-success'>06.10.2026 6:58:51 pm</span>
+<span class='badge badge-danger'>06.10.2026 6:58:54 pm</span>
+<span class='badge badge-default'>00:00:03:276</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:52 pm</td>
+        <td>
+          Taskbuddy Task Completion Flow
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:52 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/users/sendOTP<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"mobileNumber":"5558800093"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:52 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 419 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "request_id": "96bf9d67-c4a8-4c80-a5d2-d88c96346f5c"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:52 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/users/verifyOTP<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"request_id":"96bf9d67-c4a8-4c80-a5d2-d88c96346f5c","otp":"1234"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:53 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 472 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1856,
+        "name": "Dina",
+        "mobile": "5558800093",
+        "role_id": 1,
+        "email": null,
+        "client": null,
+        "fcm_token": null,
+        "client_id": 1023,
+        "client_name": null,
+        "expiry_date": "2026-09-08T13:17:02.549Z",
+        "plan_id": null,
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTg1Niwicm9sZV9pZCI6MSwiZW1haWwiOm51bGwsImNsaWVudF9pZCI6MTAyMywiaWF0IjoxNzgxMDk4MTMzLCJleHAiOjE3ODE3MDI5MzN9.S4tHXnnGHWftJ6GGy4kRH2e6L7iwK12KbbPahi11TlY",
+        "rolesaccess": [
+            
+        ],
+        "permissions": [
+            
+        ],
+        "language_codes": [
+            "hi"
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:53 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/getUserByID<br><b>METHOD:</b> GET<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{id=1856}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:53 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 398 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "start_time": null,
+        "end_time": null,
+        "gender": {
+            "label": "Male",
+            "value": 0
+        },
+        "mobile": "5558800093",
+        "address": "null",
+        "city": "",
+        "profile_image": "",
+        "status": {
+            "label": "ACTIVE",
+            "value": true
+        },
+        "role_id": 1,
+        "email": null,
+        "client_id": 1023,
+        "language_codes": [
+            "hi"
+        ],
+        "client_name": {
+            "label": "",
+            "value": 1023
+        },
+        "first_name": "Dina",
+        "last_name": "",
+        "pan_image": "",
+        "aadhar_image": "",
+        "wish_certificate_image": "",
+        "cluster": [
+            {
+                "value": 818,
+                "label": "CLUST001 (5558800091)"
+            }
+        ],
+        "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:53 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/taskAllocation/getTaskDashboard<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"type":"today","janitor_id":"1856"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:54 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 325 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "Janitor_efficiency": {
+            "totaltask": [
+                "2"
+            ],
+            "category": [
+                "Hyna Home1"
+            ],
+            "unit": "facility",
+            "closedtask": [
+                "0"
+            ]
+        },
+        "Task_status_distribution": {
+            "facility": "All Facility",
+            "pending_count": "2",
+            "accepted_count": "0",
+            "ongoing_count": "0",
+            "completed_count": "0",
+            "closure_count": "0",
+            "rejected_count": "0",
+            "completed_percentage": "0%",
+            "pending_percentage": "100%",
+            "accepted_percentage": "0%",
+            "ongoing_percentage": "0%",
+            "closure_percentage": "0%",
+            "rejected_percentage": "0%"
+        },
+        "total_rewards_points": {
+            "key": "Total Points Earned",
+            "value": 2000
+        },
+        "Task_monitoring": [
+            {
+                "allocation_id": 487451,
+                "template_id": 1947,
+                "start_time": "2026-06-10T17:30:00.000Z",
+                "janitor_name": "Dina",
+                "status": "Pending",
+                "task_names": [
+                    "Dish Washing",
+                    "Bathroom Cleaning"
+                ],
+                "task_template_name": "Customize Task - D94E8D"
+            },
+            {
+                "allocation_id": 487450,
+                "template_id": 1948,
+                "start_time": "2026-06-10T16:40:00.000Z",
+                "janitor_name": "Dina",
+                "status": "Pending",
+                "task_names": [
+                    "Dish Washing",
+                    "Bathroom Cleaning"
+                ],
+                "task_template_name": "Customize Task - DE102B"
+            }
+        ],
+        "task_closure_pending": 2,
+        "Attendance_monitoring": {
+            "attendance_percentage": "0.00"
+        },
+        "start_time": "",
+        "end_time": "",
+        "WAH_SCORE_URL": "https://woloo-prod.s3.ap-south-1.amazonaws.com/Cibil_Images/fair.png"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:54 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/taskAllocation/getAllTaskByJanitorId<br><b>METHOD:</b> GET<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>No Query Parameters</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:54 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 435 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "task_allocation_id": 487450,
+            "date": "10-06-2026",
+            "janitor_id": 1856,
+            "request_type": "Regular",
+            "issue_description": null,
+            "start_time": "10:10 PM",
+            "end_time": "11:00 PM",
+            "facility_id": 1701,
+            "template_id": 1948,
+            "template_name": "1948 - कस्टमाइज़ टास्क - DE102B",
+            "task_description": "1948 - Customize Task",
+            "facility_name": "हाइना होम1",
+            "facility_translation_found": true,
+            "location": "वेल्लोर",
+            "location_translation_found": true,
+            "estimated_time": 50,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "lat": null,
+            "lng": null,
+            "location_id": 1448,
+            "requires_task_image": true,
+            "block_name": "BLD001",
+            "pending_tasks": "0",
+            "status": "Pending",
+            "translated_status": "लंबित"
+        },
+        {
+            "task_allocation_id": 487451,
+            "date": "10-06-2026",
+            "janitor_id": 1856,
+            "request_type": "Regular",
+            "issue_description": null,
+            "start_time": "11:00 PM",
+            "end_time": "11:50 PM",
+            "facility_id": 1701,
+            "template_id": 1947,
+            "template_name": "1947 - कस्टमाइज़ टास्क - D94E8D",
+            "task_description": "1947 - Customize Task",
+            "facility_name": "हाइना होम1",
+            "facility_translation_found": true,
+            "location": "वेल्लोर",
+            "location_translation_found": true,
+            "estimated_time": 50,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "lat": null,
+            "lng": null,
+            "location_id": 1448,
+            "requires_task_image": true,
+            "block_name": "BLD001",
+            "pending_tasks": "0",
+            "status": "Pending",
+            "translated_status": "लंबित"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>6:58:54 pm</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.AssertionError: No matching task found for : null
+	at org.testng.Assert.fail(Assert.java:111)
+	at validator.TaskAllocationUtils.fetchJanitorTaskDetails(TaskAllocationUtils.java:115)
+	at workflow.TaskbuddyLoginFlowTest.loadTaskDetails(TaskbuddyLoginFlowTest.java:119)
+	at workflow.TaskbuddyLoginFlowTest.janitorTaskFlow(TaskbuddyLoginFlowTest.java:37)
+	at clientApiFlowTest.ClientAccountSetupFlowTest.Tc03_janitorTaskCompletionFlowTest(ClientAccountSetupFlowTest.java:81)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Tc04_supervisorTaskValidationFlowTest</p>
+            <p class="text-sm">
+              <span>6:58:54 pm</span> / <span>00:00:02:726</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">Tc04_supervisorTaskValidationFlowTest</h5>
+<span class='badge badge-success'>06.10.2026 6:58:54 pm</span>
+<span class='badge badge-danger'>06.10.2026 6:58:57 pm</span>
+<span class='badge badge-default'>00:00:02:726</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:55 pm</td>
+        <td>
+          Supervisor Closure Task Validation
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:55 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/users/sendOTP<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"mobileNumber":"5558800081"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:56 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 380 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "request_id": "08f25db9-8d88-4946-816c-3769a999474a"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:56 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/users/verifyOTP<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"request_id":"08f25db9-8d88-4946-816c-3769a999474a","otp":"1234"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:56 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 330 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1853,
+        "name": "Mani",
+        "mobile": "5558800081",
+        "role_id": 2,
+        "email": null,
+        "client": null,
+        "fcm_token": null,
+        "client_id": 1022,
+        "client_name": null,
+        "expiry_date": "2026-09-08T13:16:52.070Z",
+        "plan_id": null,
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTg1Mywicm9sZV9pZCI6MiwiZW1haWwiOm51bGwsImNsaWVudF9pZCI6MTAyMiwiaWF0IjoxNzgxMDk4MTM2LCJleHAiOjE3ODE3MDI5MzZ9.Xl21hZRaNQAE_jJ8zPu7HkbBquC7siCTObnpDs4YPNc",
+        "rolesaccess": [
+            
+        ],
+        "permissions": [
+            
+        ],
+        "language_codes": [
+            "en"
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:56 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/supervisor_dashboard<br><b>METHOD:</b> GET<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>No Query Params</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:57 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 467 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "task_allocation_id": 487448,
+            "date": "10-06-2026",
+            "janitor_id": 1854,
+            "updated_at": "2026-06-10T07:46:56.513Z",
+            "request_type": "Regular",
+            "start_time": "10:10 PM",
+            "end_time": "11:00 PM",
+            "facility_id": 1700,
+            "template_id": 1946,
+            "template_name": "1946 - Customize Task - FFC6CA",
+            "description": "1946 - Customize Task",
+            "facility_name": "Hyna Home1",
+            "estimated_time": 50,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "Vellore",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "Dina",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 487449,
+            "date": "10-06-2026",
+            "janitor_id": 1854,
+            "updated_at": "2026-06-10T07:46:56.562Z",
+            "request_type": "Regular",
+            "start_time": "11:00 PM",
+            "end_time": "11:50 PM",
+            "facility_id": 1700,
+            "template_id": 1945,
+            "template_name": "1945 - Customize Task - 594C45",
+            "description": "1945 - Customize Task",
+            "facility_name": "Hyna Home1",
+            "estimated_time": 50,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "Vellore",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "Dina",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:57 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/getAllUser<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"client_id":1022,"role_id":1}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:57 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 360 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "data": [
+            {
+                "id": 1854,
+                "role_id": 1,
+                "name": "Dina",
+                "mobile": "5558800082",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 817,
+                "cluster_name": "CLUST001 (5558800081)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1937,
+                        "end_time": "2026-06-10T23:50:00",
+                        "start_time": "2026-06-10T23:00:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1938,
+                        "end_time": "2026-06-10T23:00:00",
+                        "start_time": "2026-06-10T22:10:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    }
+                ],
+                "total": 1,
+                "isClientIsSupervisor": false,
+                "isPresent": false
+            }
+        ],
+        "total": 1
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>6:58:57 pm</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.AssertionError: No matching task found for : 1854
+	at org.testng.Assert.fail(Assert.java:111)
+	at validator.TaskAllocationUtils.fetchTaskDetails(TaskAllocationUtils.java:65)
+	at workflow.SupervisorTaskValidationFlow.loadTaskDetails(SupervisorTaskValidationFlow.java:178)
+	at workflow.SupervisorTaskValidationFlow.supervisorValidateClosureTask(SupervisorTaskValidationFlow.java:76)
+	at clientApiFlowTest.ClientAccountSetupFlowTest.Tc04_supervisorTaskValidationFlowTest(ClientAccountSetupFlowTest.java:88)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="6"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Tc04_supervisorTaskValidationFlowTest</p>
+            <p class="text-sm">
+              <span>6:58:57 pm</span> / <span>00:00:03:546</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">Tc04_supervisorTaskValidationFlowTest</h5>
+<span class='badge badge-success'>06.10.2026 6:58:57 pm</span>
+<span class='badge badge-danger'>06.10.2026 6:59:01 pm</span>
+<span class='badge badge-default'>00:00:03:546</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:58 pm</td>
+        <td>
+          Supervisor Closure Task Validation
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:58 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/users/sendOTP<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"mobileNumber":"5558800092"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:59 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 480 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "request_id": "5d0dd14e-0612-4739-9f88-796dff9cc5c1"
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:59 pm</td>
+        <td>
+          <b>ENDPOINT:</b> https://staging-api.woloo.in/api/whms/users/verifyOTP<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"request_id":"5d0dd14e-0612-4739-9f88-796dff9cc5c1","otp":"1234"}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:59 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 769 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "id": 1855,
+        "name": "Mani",
+        "mobile": "5558800092",
+        "role_id": 2,
+        "email": null,
+        "client": null,
+        "fcm_token": null,
+        "client_id": 1023,
+        "client_name": null,
+        "expiry_date": "2026-09-08T13:17:02.549Z",
+        "plan_id": null,
+        "checkpoint": {
+            "block": false,
+            "shift": false,
+            "client": false,
+            "cluster": false,
+            "janitor": false,
+            "facility": false,
+            "location": false,
+            "supervisor": false,
+            "templateMap": false,
+            "task_template": false
+        },
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTg1NSwicm9sZV9pZCI6MiwiZW1haWwiOm51bGwsImNsaWVudF9pZCI6MTAyMywiaWF0IjoxNzgxMDk4MTM5LCJleHAiOjE3ODE3MDI5Mzl9.FbD1O6cnNykTqWWi1JRmDECIZoloIpyoZXG89A38nlI",
+        "rolesaccess": [
+            
+        ],
+        "permissions": [
+            
+        ],
+        "language_codes": [
+            "en"
+        ]
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:59 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/supervisor_dashboard<br><b>METHOD:</b> GET<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>No Query Params</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:59:00 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 455 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": [
+        {
+            "task_allocation_id": 487450,
+            "date": "10-06-2026",
+            "janitor_id": 1856,
+            "updated_at": "2026-06-10T07:47:06.615Z",
+            "request_type": "Regular",
+            "start_time": "10:10 PM",
+            "end_time": "11:00 PM",
+            "facility_id": 1701,
+            "template_id": 1948,
+            "template_name": "1948 - Customize Task - DE102B",
+            "description": "1948 - Customize Task",
+            "facility_name": "Hyna Home1",
+            "estimated_time": 50,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "Vellore",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "Dina",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        },
+        {
+            "task_allocation_id": 487451,
+            "date": "10-06-2026",
+            "janitor_id": 1856,
+            "updated_at": "2026-06-10T07:47:06.651Z",
+            "request_type": "Regular",
+            "start_time": "11:00 PM",
+            "end_time": "11:50 PM",
+            "facility_id": 1701,
+            "template_id": 1947,
+            "template_name": "1947 - Customize Task - D94E8D",
+            "description": "1947 - Customize Task",
+            "facility_name": "Hyna Home1",
+            "estimated_time": 50,
+            "total_tasks": 2,
+            "booths": 0,
+            "floor_number": 0,
+            "location": "Vellore",
+            "lat": null,
+            "lng": null,
+            "janitor_name": "Dina",
+            "block_name": "BLD001",
+            "requires_task_image": true,
+            "pending_tasks": "0",
+            "status": "Pending"
+        }
+    ],
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:59:00 pm</td>
+        <td>
+          <b>ENDPOINT:</b> /whms/users/getAllUser<br><b>METHOD:</b> POST<br><br><b>HEADERS:</b><pre>Content-Type: application/json</pre><br><b>REQUEST BODY:</b><pre>{"client_id":1023,"role_id":1}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:59:01 pm</td>
+        <td>
+          <b>STATUS CODE:</b> 200<br><br><b>RESPONSE TIME:</b> 658 ms<br><br><b>RESPONSE BODY:</b><pre>{
+    "results": {
+        "data": [
+            {
+                "id": 1856,
+                "role_id": 1,
+                "name": "Dina",
+                "mobile": "5558800093",
+                "city": "",
+                "gender": "Male",
+                "address": "null",
+                "profile_image": null,
+                "status": true,
+                "cluster_id": 818,
+                "cluster_name": "CLUST001 (5558800091)",
+                "pincode": null,
+                "email": null,
+                "base_url": "https://storage.googleapis.com/woloo-taskmanagement-s3bucket",
+                "task_times": [
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1939,
+                        "end_time": "2026-06-10T23:50:00",
+                        "start_time": "2026-06-10T23:00:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    },
+                    {
+                        "days": [
+                            "Monday",
+                            "Tuesday",
+                            "Wednesday",
+                            "Thursday",
+                            "Friday",
+                            "Saturday"
+                        ],
+                        "task_id": 1940,
+                        "end_time": "2026-06-10T23:00:00",
+                        "start_time": "2026-06-10T22:10:00",
+                        "task_names": [
+                            "Bathroom Cleaning",
+                            "Dish Washing"
+                        ],
+                        "facility_name": "Hyna Home1",
+                        "facility_type": "Home"
+                    }
+                ],
+                "total": 1,
+                "isClientIsSupervisor": false,
+                "isPresent": false
+            }
+        ],
+        "total": 1
+    },
+    "success": true
+}</pre>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>6:59:01 pm</td>
+        <td>
+          <textarea readonly class="code-block">java.lang.AssertionError: No matching task found for : 1856
+	at org.testng.Assert.fail(Assert.java:111)
+	at validator.TaskAllocationUtils.fetchTaskDetails(TaskAllocationUtils.java:65)
+	at workflow.SupervisorTaskValidationFlow.loadTaskDetails(SupervisorTaskValidationFlow.java:178)
+	at workflow.SupervisorTaskValidationFlow.supervisorValidateClosureTask(SupervisorTaskValidationFlow.java:76)
+	at clientApiFlowTest.ClientAccountSetupFlowTest.Tc04_supervisorTaskValidationFlowTest(ClientAccountSetupFlowTest.java:88)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</textarea>
+          
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view exception-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Exception</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">1</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log badge-danger'>6</span>
+</span>
+<p class="name">java.lang.AssertionError</p>
+<p class="duration text-sm">6 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>java.lang.AssertionError</h4>
+<span status="fail" class='badge log badge-danger'>6 failed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>18:58:35 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>Tc02_supervisorLoginTest</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>18:58:43 pm</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>Tc02_supervisorLoginTest</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>18:58:48 pm</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>Tc03_janitorTaskCompletionFlowTest</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>18:58:51 pm</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>Tc03_janitorTaskCompletionFlowTest</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>18:58:54 pm</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>Tc04_supervisorTaskValidationFlowTest</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>18:58:57 pm</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>Tc04_supervisorTaskValidationFlowTest</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Jun 10, 2026 06:58:35 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Jun 10, 2026 06:59:01 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>0</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>6</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='0%'>
+<b>0</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='100%'><b>6</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='0%'><b>0</b> events passed</small></div>
+<div>
+<small data-tooltip='7%'><b>6</b> events failed,
+<b data-tooltip='%'>70</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"Tc02_supervisorLoginTest":7.89,"Tc02_supervisorLoginTest":4.211,"Tc03_janitorTaskCompletionFlowTest":3.341,"Tc03_janitorTaskCompletionFlowTest":3.276,"Tc04_supervisorTaskValidationFlowTest":2.726,"Tc04_supervisorTaskValidationFlowTest":3.546
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Framework</td>
+<td>REST Assured + TestNG</td>
+</tr>
+<tr>
+<td>OS</td>
+<td>Windows 11</td>
+</tr>
+<tr>
+<td>Java Version</td>
+<td>23.0.2</td>
+</tr>
+<tr>
+<td>Execution Time</td>
+<td>20260610_185835</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 0,
+failParent: 6,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 0,
+failEvents: 6,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 70
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

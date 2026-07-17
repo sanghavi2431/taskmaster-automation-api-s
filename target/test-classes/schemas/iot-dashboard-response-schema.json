@@ -1,0 +1,130 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "additionalProperties": false,
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "gauge_graph_data",
+        "alerts_notification",
+        "ammonia_unit",
+        "range_of_ppm",
+        "avgppm_time_range",
+        "avgppm_period_comparison",
+        "summary",
+        "isIotDeviceConfigured",
+        "today_vs_yesterday_alert_trend",
+        "isdeviceOff",
+        "hourlydata"
+      ],
+
+      "properties": {
+
+        "gauge_graph_data": {
+
+          "type": "object",
+
+          "required": [
+            "ppm",
+            "condition"
+          ],
+
+          "properties": {
+
+            "avg_amonia": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+
+            "pcd_max": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+
+            "ppm": {
+              "type": "object"
+            },
+
+            "condition": {
+              "type": "string"
+            },
+
+            "ppm_max_value": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+
+            "ppm_max_time": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+
+        "alerts_notification": {
+          "type": "array"
+        },
+
+        "ammonia_unit": {
+          "type": "string"
+        },
+
+        "range_of_ppm": {
+          "type": "object"
+        },
+
+        "avgppm_time_range": {
+          "type": "array"
+        },
+
+        "avgppm_period_comparison": {
+          "type": "object"
+        },
+
+        "summary": {
+          "type": "object"
+        },
+
+        "isIotDeviceConfigured": {
+          "type": "boolean"
+        },
+
+        "today_vs_yesterday_alert_trend": {
+          "type": "object"
+        },
+
+        "isdeviceOff": {
+          "type": "boolean"
+        },
+
+        "hourlydata": {
+          "type": "array"
+        }
+      }
+    }
+  }
+}

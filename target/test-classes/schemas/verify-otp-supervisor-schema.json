@@ -1,0 +1,176 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "id",
+        "name",
+        "mobile",
+        "role_id",
+        "client_id",
+        "checkpoint",
+        "token",
+        "rolesaccess",
+        "permissions",
+        "language_codes"
+      ],
+
+      "properties": {
+
+        "id": {
+          "type": "integer"
+        },
+
+        "name": {
+          "type": "string"
+        },
+
+        "mobile": {
+          "type": "string"
+        },
+
+        "role_id": {
+          "type": "integer"
+        },
+
+        "email": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+
+        "client": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+
+        "fcm_token": {
+          "type": ["string", "null"]
+        },
+
+        "client_id": {
+          "type": "integer"
+        },
+
+        "client_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+
+        "expiry_date": {
+          "type": "string"
+        },
+
+        "plan_id": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+
+        "token": {
+          "type": "string"
+        },
+
+        "rolesaccess": {
+          "type": "array"
+        },
+
+        "permissions": {
+          "type": "array"
+        },
+
+        "language_codes": {
+
+          "type": "array",
+
+          "items": {
+            "type": "string"
+          }
+        },
+
+        "checkpoint": {
+
+          "type": "object",
+
+          "required": [
+            "block",
+            "shift",
+            "client",
+            "cluster",
+            "janitor",
+            "facility",
+            "location",
+            "supervisor",
+            "templateMap",
+            "task_template"
+          ],
+
+          "properties": {
+
+            "block": {
+              "type": "boolean"
+            },
+
+            "shift": {
+              "type": "boolean"
+            },
+
+            "client": {
+              "type": "boolean"
+            },
+
+            "cluster": {
+              "type": "boolean"
+            },
+
+            "janitor": {
+              "type": "boolean"
+            },
+
+            "facility": {
+              "type": "boolean"
+            },
+
+            "location": {
+              "type": "boolean"
+            },
+
+            "supervisor": {
+              "type": "boolean"
+            },
+
+            "templateMap": {
+              "type": "boolean"
+            },
+
+            "task_template": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

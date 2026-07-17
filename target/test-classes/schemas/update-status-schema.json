@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "current_Task_status"
+      ],
+
+      "properties": {
+
+        "current_Task_status": {
+          "type": "integer"
+        }
+      }
+    }
+  }
+}

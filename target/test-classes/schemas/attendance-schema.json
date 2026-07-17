@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "message",
+        "attendance"
+      ],
+
+      "properties": {
+
+        "message": {
+          "type": "string"
+        },
+
+        "attendance": {
+
+          "type": "object",
+
+          "required": [
+            "last_attendance",
+            "last_attendance_date"
+          ],
+
+          "properties": {
+
+            "last_attendance": {
+
+              "type": "object",
+
+              "required": [
+                "type",
+                "time",
+                "location"
+              ],
+
+              "properties": {
+
+                "type": {
+                  "type": "string"
+                },
+
+                "time": {
+                  "type": "string"
+                },
+
+                "location": {
+
+                  "type": "array",
+
+                  "minItems": 2,
+
+                  "maxItems": 2,
+
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              }
+            },
+
+            "last_attendance_date": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "client_id",
+        "expiry_date",
+        "plan_id",
+        "facilities"
+      ],
+
+      "properties": {
+
+        "client_id": {
+          "type": "integer"
+        },
+
+        "expiry_date": {
+          "type": "string"
+        },
+
+        "plan_id": {
+          "type": ["integer", "null"]
+        },
+
+        "facilities": {
+
+          "type": "array",
+
+          "items": {
+
+            "type": "object",
+
+            "required": [
+              "id"
+            ],
+
+            "properties": {
+
+              "id": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "required": [
+        "total",
+        "facilities"
+      ],
+
+      "properties": {
+
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        },
+
+        "facilities": {
+
+          "type": "array",
+
+          "items": {
+
+            "type": "object",
+
+            "required": [
+              "id",
+              "block_name",
+              "block_id",
+              "location_name",
+              "floor_number",
+              "client_name",
+              "facility_name",
+              "facility_type",
+              "description",
+              "shift_ids",
+              "wah_score",
+              "status",
+              "no_of_booths",
+              "created_at",
+              "updated_at",
+              "cluster_id",
+              "shifts",
+              "subscription_status",
+              "plan_id",
+              "plan_name",
+              "isFutureSubscription",
+              "isFreeTrial",
+              "total"
+            ],
+
+            "properties": {
+
+              "id": {
+                "type": "integer"
+              },
+
+              "block_name": {
+                "type": "string",
+                "minLength": 1
+              },
+
+              "block_id": {
+                "type": "integer"
+              },
+
+              "location_name": {
+                "type": "string",
+                "minLength": 1
+              },
+
+              "floor_number": {
+                "type": "integer"
+              },
+
+              "client_name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+
+              "facility_name": {
+                "type": "string",
+                "minLength": 1
+              },
+
+              "facility_type": {
+                "type": "string",
+                "minLength": 1
+              },
+
+              "description": {
+                "type": "string"
+              },
+
+              "shift_ids": {
+                "type": [
+                  "array",
+                  "null",
+                  "object"
+                ]
+              },
+
+              "wah_score": {
+                "type": "string"
+              },
+
+              "status": {
+                "type": "boolean"
+              },
+
+              "no_of_booths": {
+                "type": "integer"
+              },
+
+              "created_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+
+              "updated_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+
+              "cluster_id": {
+                "type": "integer"
+              },
+
+              "shifts": {
+
+                "type": "array",
+
+                "items": {
+
+                  "type": "object",
+
+                  "required": [
+                    "end_time",
+                    "shift_id",
+                    "shift_name",
+                    "start_time"
+                  ],
+
+                  "properties": {
+
+                    "end_time": {
+                      "type": "string"
+                    },
+
+                    "shift_id": {
+                      "type": "integer"
+                    },
+
+                    "shift_name": {
+                      "type": "string"
+                    },
+
+                    "start_time": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+
+              "subscription_status": {
+                "type": "string"
+              },
+
+              "plan_id": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+
+              "plan_name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+
+              "isFutureSubscription": {
+                "type": "boolean"
+              },
+
+              "isFreeTrial": {
+                "type": "boolean"
+              },
+
+              "total": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

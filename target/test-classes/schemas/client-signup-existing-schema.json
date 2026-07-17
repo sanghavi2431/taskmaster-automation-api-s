@@ -1,0 +1,174 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "type": "object",
+
+  "additionalProperties": false,
+
+  "required": [
+    "results",
+    "success"
+  ],
+
+  "properties": {
+
+    "success": {
+      "type": "boolean"
+    },
+
+    "results": {
+
+      "type": "object",
+
+      "additionalProperties": false,
+
+      "required": [
+        "id",
+        "client_type_id",
+        "status",
+        "created_at",
+        "updated_at",
+        "client_user_id",
+        "expiry_date",
+        "checkpoint",
+        "mobile",
+        "woloo_points",
+        "requires_task_image"
+      ],
+
+      "properties": {
+
+        "id": {
+          "type": "integer"
+        },
+
+        "client_type_id": {
+          "type": "integer"
+        },
+
+        "client_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+
+        "status": {
+          "type": "boolean"
+        },
+
+        "created_at": {
+          "type": "string"
+        },
+
+        "updated_at": {
+          "type": "string"
+        },
+
+        "client_user_id": {
+          "type": "integer"
+        },
+
+        "plan_id": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+
+        "expiry_date": {
+          "type": "string"
+        },
+
+        "checkpoint": {
+
+          "type": "object",
+
+          "required": [
+            "block",
+            "shift",
+            "client",
+            "cluster",
+            "janitor",
+            "facility",
+            "location",
+            "supervisor",
+            "templateMap",
+            "task_template"
+          ],
+
+          "properties": {
+
+            "block": {
+              "type": "boolean"
+            },
+
+            "shift": {
+              "type": "boolean"
+            },
+
+            "client": {
+              "type": "boolean"
+            },
+
+            "cluster": {
+              "type": "boolean"
+            },
+
+            "janitor": {
+              "type": "boolean"
+            },
+
+            "facility": {
+              "type": "boolean"
+            },
+
+            "location": {
+              "type": "boolean"
+            },
+
+            "supervisor": {
+              "type": "boolean"
+            },
+
+            "templateMap": {
+              "type": "boolean"
+            },
+
+            "task_template": {
+              "type": "boolean"
+            }
+          }
+        },
+
+        "email": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+
+        "mobile": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 10
+        },
+
+        "org_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+
+        "woloo_points": {
+          "type": "integer"
+        },
+
+        "requires_task_image": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}
