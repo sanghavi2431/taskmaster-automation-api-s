@@ -1,0 +1,17 @@
+name: Check Deployment
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download deployment file
+        run: |
+          curl -o last-deployment.json https://storage.googleapis.com/api-automation-trigger/last-deployment.json.txt
+
+      - name: Print file
+        run: |
+          cat last-deployment.json
